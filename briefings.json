@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-11-30",
+    "daily_summary": "感恩節週末新文章不多，但有兩篇值得讀：一位獨立設計師老實盤點 AI 哪裡好用、哪裡不行，結論是 AI 原型很強，但洞察還是要自己消化；另一篇主張設計的價值要從畫面轉到定義意義與結構。Brand 這邊，London Museum 新館商店示範了怎麼讓 30 多家工作室各自發揮，又不失整體感。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": true,
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "summary": "做了 27 年工程師的 Simon Willison 二度上節目，說工程師這份工作過去一年的變化，比他整個職涯加起來還大。聊到「放不下 AI」的狂熱、工程師與數學家的存在焦慮、AI 怎麼讓遊戲開發變簡單，以及為什麼現在每個工程師都需要一個行銷夥伴。內容偏工程，完整逐字稿要付費，設計師可以挑「做得出來不難，難的是讓人知道」這段聽。"
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "How I use AI as a solo designer",
+          "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者從 30 多人的設計團隊跳到 B2B 電商新創當唯一的 UX，逐項盤點 AI 在他工作裡哪些好用、哪些失敗。最好用的是用 Claude Code 做可互動原型：紙上草圖→Figma 排版→Claude Code 做出單一 HTML 原型，連使用者測試前 15 分鐘都能一句話把商品資料從服裝換成電子產品，讓受測者不被假資料分心。研究彙整則踩過坑：全丟給 Gemini 整理很快，但兩週後幾乎記不得結論、細節被抹平，還會出現受訪者沒講過的話，所以他改成自己記時間戳、自己歸納主題，AI 只當「超級文字編輯器」。拿 AI 找新視覺方向則很失望，產出天馬行空卻沒深度。對人力少的工作室很實用：AI 最值得投資在原型和溝通，洞察那一段必須自己消化，否則提案時會沒有底氣。"
+        },
+        {
+          "title": "The end of the interface is the beginning of design",
+          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "Patrizia Bertini 認為設計這十年從「design thinking」退化成「design doing」：Figma 讓工具變成工作室、McKinsey 報告讓產出被量化、設計師被塞進 sprint 用畫面數計績效，結果 AI 一來，畫面成了最便宜的東西。她預測使用者未來看到的介面會由各自的 AI agent 依裝置和情境即時生成，設計師的工作會從畫面、元件往上一層，變成定義「意義」：每個元素是什麼、和誰有關、什麼情況下絕不能隱藏（例：按鈕不再是藍色方塊，而是「確認付款的動作」）。她用早年使用者自訂 stylesheet 的無障礙經驗做比喻，也引用 John Maeda 2026 年報告「From UX to AX」。對工作室的啟發是：提案時要能說清楚結構和規則，而不只是交付漂亮畫面。"
+        }
+      ],
+      "buzz": "感恩節週末產品圈比較安靜，討論集中在 AI 對設計師的實際影響：一邊是實戰派分享 AI 原型已經取代 Figma 點擊原型，但研究洞察交給 AI 會讓人失去判斷力；另一邊是觀點派主張設計要從畫面退到後面，去定義資訊結構與意義。UX Collective 也開了新系列，改問「AI 正在把我們變成什麼樣的人」。"
+    },
+    "brand": {
+      "articles": [
+        {
+          "title": "Playful shop design for new London Museum embraces ‘radical eclecticism’",
+          "url": "https://www.designweek.co.uk/playful-shop-design-for-new-london-museum-embraces-radical-eclecticism/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "London Museum 花 4.37 億英鎊搬進 Smithfield 市場的 1883 年維多利亞建築，館方設計總監 Josh Green（前 Burberry、建築師出身）一口氣找了 30 多家大大小小的創意工作室分工。商店的要求是「忠於博物館品牌，但因為有獨立入口，要有自己的個性」，而且必須靈活：中層展示櫃仿照磚拱造型、可以移動，延續舊市場店鋪能「打通」擴張的設計邏輯。陳列把倫敦地標做成迷你城市模型，順勢展示新識別的招牌鴿子周邊；磁磚用倫敦工地廢土壓製，櫥窗則是充滿倫敦梗的「出門必備組」。對工作室的啟發：大型品牌案可以用一個清楚的總原則（這裡是「radical eclecticism」）管理多家廠商，讓每塊都有個性又不散。"
+        }
+      ],
+      "buzz": "這段期間品牌圈新文章很少，焦點落在 London Museum 新館：從 Uncommon 的新識別到商店、導視、餐廳，30 多家工作室各負責一塊，示範了用一個總原則串起多方合作。Creative Review 也報導了 Turner’s House 的新識別，延續文化機構換裝的話題。"
+    },
+    "highlights": {
+      "summary": [
+        "AI 原型很強，但洞察還是要自己消化",
+        "從畫面轉到定義意義與結構",
+        "各自發揮，又不失整體感"
+      ],
+      "product": [
+        "AI 原型已經取代 Figma 點擊原型",
+        "去定義資訊結構與意義"
+      ],
+      "brand": [
+        "用一個總原則串起多方合作",
+        "文化機構換裝"
+      ]
+    },
+    "brand_cases": []
+  },
+  {
     "date": "2026-11-27",
     "daily_summary": "這兩天兩邊都在問同一件事：設計師的價值到底在「執行」還是「判斷」。Product 這邊有人主張別再幫產品做「未來防護」，改成可逆的小賭注；也有人提議把「質疑 brief」變成收費的調查階段。Brand 這邊最實用的是一篇設計侵權指南，提醒工作室接到「做得像某某」的 brief 時要先留書面紀錄；Visa 和 Caixa 兩個金融品牌則示範了保住舊資產、只加新語彙的翻新方式。",
     "jenny_wen": {
@@ -1491,178 +1557,6 @@
             "body": "下一步是在每個產地做出像マルヒロ 那樣的「一番星（第一顆星）」，有了領頭羊，第二、第三家就會跟上，整個產地被拉起來。他也重視「旅行」：新潟燕三條的「工場の祭典」吸引數萬人，看過製造現場的人都會買東西。但光有漂亮工坊只會吸引狂熱者，還要有在地餐廳和好旅館，廠商有責任一起把環境做出來。如果 100 年後日本約 300 個產地都還活著，就會成為真正的「工藝大國」。",
             "quote_ja": "",
             "quote_zh": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-03",
-    "daily_summary": "今天 Product 圈的主線是 AI 背後看不見的東西怎麼設計：Taras Bakusevych 談費用該在什麼時機讓人看見，Pekka Puhakka 則用一顆 260 種變體的按鈕，說明設計系統真正該保存的是判斷。Brand 這邊最值得工作室看的是 HOW+HOW：把多年給客戶的建議用在自己身上，連官網都為 AI 搜尋重做，很適合拿來檢視隅室自己的門面。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": true,
-      "title": "How a 19-year-old intern built the growth engine behind this $2B AI company | Hector Serrano",
-      "url": "https://www.lennysnewsletter.com/p/how-a-19-year-old-intern-built-the",
-      "summary": "Wispr Flow 內容主管 Hector Serrano 分享他怎麼管理 50 位創作者，每月產出 500–600 支付費 UGC 廣告，把直營消費品牌常用的打法搬到 SaaS。這集偏成長行銷，和設計距離較遠，所以沒排進今天的 Product 5 篇。網站上的重點整理在付費牆後，這裡只根據公開的節目介紹與大綱。"
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "How to design transparent AI cost controls",
-          "url": "https://uxdesign.cc/how-to-design-transparent-ai-cost-controls-a44fd52b9104",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Taras Bakusevych 認為，AI 費用設計其實是兩個決定：使用者看到的計價單位，以及他們在什麼時機理解成本。token 是系統的貨幣，不是使用者的，「用了 382,000 tokens」無法幫人判斷下一步。他比較 token、金額、credits、任務與額度，指出關鍵差別在不確定性由誰承擔。實作上，昂貴的批次工作要在開始前顯示價格或合理區間，日常對話則適合用額度，避免把嘗試變成記帳。接 AI 產品案時，可以直接用這個框架檢查定價畫面。"
-        },
-        {
-          "title": "State of a system",
-          "url": "https://uxdesign.cc/state-of-a-system-5c8473db1e9",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "設計顧問 Pekka Oskari Puhakka 回顧一個大型企業設計系統的整併案：約 40 個元件，交付時有 1,786 個變體，光按鈕就有 260 個，其中只有 15 個需要真正思考，其餘 245 個都是算術。他的主張是，僵硬的設計套件只是設計決定的快取，很快會過時，而只靠文件又讓維護一致性的人有責任沒權力。他提出的假設是，治理一份 LLM skill 可能比元件或文件更適合當演進中的系統基礎，但他也承認這還需要實際專案驗證。顧問可以學的是：交付前先分清楚哪些是決定，哪些只是變化。"
-        },
-        {
-          "title": "Context is the new interface",
-          "url": "https://uxdesign.cc/context-is-the-new-interface-c16b7f6e77be",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Aurélie Radom 指出，使用者的意圖不會照 App 的邊界走，過去都是人自己把脈絡從一個產品帶到另一個。她以 Apple 的 App Intents 為例，說明當 AI 能跨產品接手任務，設計問題就變成在對的時刻提供對的資訊與能力。文中也提醒，記得不等於仍然適用：系統該讓人看到它打算使用的脈絡，例如那間餐廳是朋友半年前推薦的，好讓人有機會修正。對設計師的啟發是，要把脈絡當成設計材料，主動決定什麼該記住、分享或保持私密。"
-        },
-        {
-          "title": "How Figma's PMs actually use AI every day | Ezra Mechaber (PM, Figma)",
-          "url": "https://www.lennysnewsletter.com/p/how-figmas-pms-actually-use-ai-every",
-          "source": "How I AI（Lenny's Newsletter）",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Figma 成長 PM Ezra Mechaber 發現公司裡很少非工程師把 AI 用在真正的工作上，於是把自己的 Claude Code 設定做成共用 repo，累積 31 個 skill，已有 60 多位 PM 使用。節目示範了每天跑六次的 Slack 整理、用 Codex 抓 bug，以及只留一個人工檢查點的自動實驗流程 AutoXP。這裡只根據節目介紹與大綱，沒有讀到逐字稿。對小工作室的啟發（這是我的推論）：可以把設計評論、交付檢查這類重複工作做成共用 skill。"
-        },
-        {
-          "title": "Virtue ethics in everyday interface design",
-          "url": "https://uxdesign.cc/virtue-ethics-in-everyday-interface-design-5f2aca841781",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Michael Buckley 用德行倫理學重新看介面：設計師的善意不能代替判斷，因為我們決定了什麼被看見、什麼被鼓勵。他用一個假設的分享對話框舉例，當使用者還沒打開文章就要分享，介面可以加一句提醒，並把「閱讀文章」設成主按鈕，但仍保留直接分享的選項。這讓摩擦變成支持思考，而不是剝奪自主。實際用法是，在評估流程時除了問「任務好不好完成」，也問這個流程讓人練習了什麼。"
-        }
-      ],
-      "buzz": "這 48 小時大家都在談 AI 進到產品後，設計的工作往介面之外移動：成本怎麼揭露、脈絡怎麼傳遞、設計系統怎麼交給 LLM 治理。另一條線是團隊實作，Figma 的 PM 把個人的 AI 流程做成共用 skill 庫，可重複使用的工作方法本身變成資產。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "How&How launches a new name, strategy, visual identity and website",
-          "url": "https://www.creativeboom.com/news/london-and-la-studio-howhow-launches-a-new-name-visual-identity-and-website/",
-          "source": "Creative Boom",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "倫敦與洛杉磯的品牌工作室 How&How 成立六年後改名 HOW+HOW，整個品牌建立在一句「Turn up your truth」上。創辦人 Cat How 說，他們多年告訴客戶要放大自己的獨特觀點，這次是照自己的建議做。logo 像類比音量旋鈕，可隨版面伸縮，再搭配 3D 插畫、Wagram 襯線字與名為 Gello 的黃綠色，文案也變得更短更直接。官網還為 AI 搜尋重做，讓大型語言模型更容易讀取。對隅室來說，這是很具體的自我檢查：我們的門面有沒有做到自己對客戶說的話。"
-        },
-        {
-          "title": "Swiss Typefaces crafts a warmer, friendlier custom font for Swiss Post",
-          "url": "https://www.creativeboom.com/work/swiss-typefaces-crafts-a-warmer-friendlier-custom-font-for-swiss-post/",
-          "source": "Creative Boom",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Swiss Typefaces 花三年為瑞士郵政打造 Swiss Post Sans，目標反而是不引人注意，清晰易讀優先。新字體必須直接替換舊字體而不動到版面，所以要對齊原本的字面份量，還要支援德、法、義與羅曼什語四種語言。預設使用等寬數字，讓價格和時刻表對齊；斜體不是單純傾斜，而是加入手寫特徵，用來擔任標題與招牌上的品牌聲音。這個案子示範了，大型品牌的字體工作常常是在限制裡，把溫度一點一點加回去。"
-        },
-        {
-          "title": "Children’s toys don’t need to be an eyesore with Odd Works’ tasteful identity for Toyto",
-          "url": "https://www.itsnicethat.com/articles/odd-works-toyto-graphic-design-project-021126",
-          "source": "It's Nice That",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "柏林木製玩具品牌 Toyto 想成為螢幕娛樂的替代選擇，里斯本與倫敦的工作室 Odd Works 沒有走童趣路線，而是參考包浩斯、瑞士風格與 Braun 這些「大人的設計」。字標的字母由呼應木玩具的形狀構成，再用 Labil Grotesk 會傾斜的字形帶入玩心。包裝乾淨到可以直接放書架，靠壓印和複雜色彩創造觸感。值得學的是定位思考：這類產品的買家是家長，所以視覺要同時對大人和孩子說話。"
-        },
-        {
-          "title": "This celebrity ad shows what a difference it makes when you don't use CGI",
-          "url": "https://www.creativeboom.com/work/isobels-financial-services-ad-shows-what-a-difference-it-makes-when-you-dont-use-cgi/",
-          "source": "Creative Boom",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Isobel 為金融服務公司 St. James's Place 製作「See your wealth differently」廣告，主張好的理財建議是幫人理解已知的資訊，不是塞更多資訊。影片中 Keeley Hawes 迷失在印刷紙張堆成的高牆迷宮裡，高牆用真紙在攝影棚搭建，沒有使用 CGI。紙張與沙漏的意象也延伸到品牌的其他素材。這是金融這種抽象類別很好的參考：用一個實體比喻代替大量文案，再讓比喻長成品牌的視覺母題。"
-        },
-        {
-          "title": "Indian Garage drops 'Co' from name, unveils new brand identity with Suryakumar Yadav",
-          "url": "https://www.medianews4u.com/indian-garage-drops-co-from-name-unveils-new-brand-identity-with-suryakumar-yadav/",
-          "source": "Medianews4u",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "印度男裝品牌 Indian Garage Co 改名拿掉 Co，並更新 logo 與視覺識別，定位轉向「Everyday Hero」：白手起家、有國際視野，不想為品牌溢價買單的印度男性。品牌同時主打為印度人身形設計的版型與本土價格，並在孟買的店面辦發表活動。這篇偏新聞稿，視覺決策著墨不多，可參考的是它怎麼把名字的車庫創業故事接到目標客群的自我認同。"
-        }
-      ],
-      "buzz": "品牌圈這兩天的案子都在走克制而有實體感的路：Swiss Post 花三年做一套不搶戲的字體，Toyto 用大人的設計語言做玩具，St. James's Place 用真紙搭出迷宮而不靠 CGI。HOW+HOW 的改版則提醒大家，工作室自己的品牌也會被客戶拿來檢驗。"
-    },
-    "highlights": {
-      "summary": [
-        "費用該在什麼時機讓人看見",
-        "真正該保存的是判斷",
-        "把多年給客戶的建議用在自己身上"
-      ],
-      "product": [
-        "設計的工作往介面之外移動",
-        "可重複使用的工作方法本身變成資產"
-      ],
-      "brand": [
-        "克制而有實體感",
-        "工作室自己的品牌也會被客戶拿來檢驗"
-      ]
-    },
-    "brand_cases": [
-      {
-        "title": "年商20億円の食器「ARAS」 伝統工芸産地で新ブランドが未来を拓く",
-        "title_zh": "年營收 20 億日圓的餐具 ARAS：在傳統工藝產地，用新品牌打開未來",
-        "url": "https://forbesjapan.com/articles/detail/95464",
-        "source": "Forbes JAPAN",
-        "lang": "日文",
-        "published": "2026-04",
-        "category": "策略抉擇",
-        "brand_name": "石川樹脂工業（ARAS，石川縣加賀市樹脂餐具品牌）",
-        "consultant": "上町達也（secca）",
-        "partial": false,
-        "cover_image": "https://images.forbesjapan.com/media/article/95464/images/main_image_4bfe6d66be562f2fe4782579f05f34ea4f006077.jpg",
-        "story": {
-          "problem": "石川樹脂工業位在山中漆器產地（石川縣加賀市），長年以 OEM 量產樹脂胎漆器，但光靠代工已很難撐下去。當地過疎化嚴重，據說 20 年後生產人口會減半。更早推出的「ゆらぎタンブラー」雖然獲星野集團採用，每個 300 日圓的價格卻賺不到足夠營收。",
-          "approach": "第三代石川勤 2016 年回到家業，決定發展自有品牌，並找金澤創作團隊 secca 的上町達也合作。兩人考慮過各種形式後，選擇正面挑戰自己從小熟悉的「器」。2018 年啟動專案，產品同時追求不易摔破的機能與工藝般的美感。記取タンブラー的教訓，他們訂出合理價格、找齊各領域專業人才、建立行銷體制，並以電商直售為主，同時把顧客意見放回產品開發。",
-          "result": "ARAS 於 2020 年上市，5 年達到年營收 20 億日圓，占公司總營收七成以上，也擴展到餐廳、飯店等業務市場，並取得 40 件以上設計權。海外營收目前只占幾個百分點，是下一階段的課題。",
-          "takeaway": "第一，產品被好評不等於生意成立，提案時要把定價和行銷體制一起設計，不能只交付造型。第二，品牌的第一步可以是選戰場：回到自己最有資格談的品類。第三，自有品牌讓企業能重新決定哪些工序交給機器、哪些留給人，這也是對製造業客戶很有力的提案角度。"
-        },
-        "guide": [
-          {
-            "heading": "代工撐不下去，產地也在消失",
-            "body": "山中漆器有 400 年以上的歷史，石川樹脂工業戰後從木胎製造起家，後來以 OEM 量產樹脂胎漆器。問題有兩層：公司只靠代工，事業很難延續；產地持續過疎化，據說 20 年後生產人口會減半。石川勤 2016 年回到家業，把自有品牌視為出路。他的危機感不只關於自家公司，也關於地方文化能否傳下去。",
-            "quote_ja": "このままでは日本の工芸も、地域の文化自体も次世代に継承できない。",
-            "quote_zh": "再這樣下去，日本的工藝和地方文化本身，都無法傳承給下一代。"
-          },
-          {
-            "heading": "找對夥伴，再選定戰場",
-            "body": "石川勤向金澤創作團隊 secca 的代表上町達也諮詢。一位有素材研究背景，一位專注設計飲食體驗，兩人在造物的想法上很有共鳴。他們討論過各種可能的形式，最後選了「器」。理由很直接：石川勤從小身邊就是山中漆器和九谷燒，所以決定用產地最核心的品類一決勝負。這是一個帶著風險的選擇，但也是他最有立場去做的。"
-          },
-          {
-            "heading": "把樹脂做出工藝感",
-            "body": "專案在 2018 年啟動，目標是做出不易摔破、用得安心、能長久使用的器。它雖是樹脂量產品，卻要有工藝的美感，也要讓配菜和擺盤更有樂趣。量產品的每一件仍帶有各自的個性，這讓它跳脫了一般樹脂餐具的印象。銷售以電商直售為主，很快打開市場，後來也擴展到餐廳和飯店等業務用途。"
-          },
-          {
-            "heading": "300 日圓杯子留下的教訓",
-            "body": "ARAS 之前，他們開發過「ゆらぎタンブラー」，雖然得到星野集團採用，評價很好，但每個 300 日圓的價格無法帶來足夠營收。這次經驗直接改變了 ARAS 的做法：訂出合理價格，各部門找來專業人才，建立行銷體制，把顧客的聲音反映到產品，並持續投資宣傳。最後 ARAS 占公司營收七成以上。這段是全文對顧問最有用的地方：好產品要有對應的商業結構才能成立。"
-          },
-          {
-            "heading": "品牌也改變了工廠裡的分工",
-            "body": "石川勤說，這份價值不只傳到顧客那邊，也傳到職人身上。因為是自有品牌，他們可以從設計階段就規劃哪些工序用機器人提高效率，哪些工序留給人手。代工時只能照別人的規格做，有了品牌才有這個決定權。文章也提到，他們已經取得 40 件以上的設計權，防止仿冒傷害品牌與產地信任，同時增加海外談判的籌碼。",
-            "quote_ja": "職人の仕事の価値を残し、高めることができるのです",
-            "quote_zh": "這樣就能保留職人工作的價值，並進一步提升它。"
-          },
-          {
-            "heading": "下一步：連飲食文化一起賣，把人帶回產地",
-            "body": "海外營收目前只占幾個百分點，但新工廠即將完工，正準備全面拓展海外。他們的策略是連飲食文化一起賣，因為海外客人會問為什麼在日本、為什麼在山中製造。因此他們仔細說明品牌由來和加賀、山中的歷史，也希望一併推廣山中漆器和九谷燒。具體行動包括與海外代理商規劃產業觀光和工藝產地套裝行程，以多語言、多幣別的跨境電商為主軸，並在舊金山和香港推展。文章把他的海外策略歸納為重視信任勝過效率。"
           }
         ]
       }
