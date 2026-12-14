@@ -1,5 +1,179 @@
 [
   {
+    "date": "2026-12-14",
+    "daily_summary": "Product 圈這幾天很一致：AI 讓團隊做得更快，但「快」不等於「對」。Lenny's 請來 Jeff Patton 提醒 AI 常常只是讓團隊更快做蠢事，另一篇直接點名合成使用者只會附和你的假設。Brand 這邊，Design Week 提醒 Photoshop 會自動把 AI 使用紀錄寫進檔案，接案前最好先跟客戶談好 AI 能用到哪裡；品牌案例則是八木彩替神戸屋小店型做的空間設計規範。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": true,
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+      "summary": "《User Story Mapping》作者 Jeff Patton 不談 AI 改變了什麼，反過來談沒變的東西：好產品的基本功還是一樣，AI 常常只是讓團隊更快做蠢事。"
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+          "source": "Lenny's Podcast",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "《User Story Mapping》作者 Jeff Patton 帶產品團隊超過 20 年，這集他不談 AI 改變了什麼，反過來談沒變的東西：做好產品的基本功還是一樣，AI 常常只是讓團隊更快做蠢事。他分清楚 output（做出來的東西）、outcome（使用者行為的改變）、impact（對生意的影響）三件事，也說很多 AI 產品是「dancing bearware」：熊會跳舞很驚人，但跳得並不好。他還建議別再用「As a user, I want...」這種 user story 格式。對工作室來說，這集很適合拿來跟客戶溝通：AI 讓我們做得更快，但要先確認做的是對的東西。"
+        },
+        {
+          "title": "AI won’t tell you what you need to hear. Your idea sucks.",
+          "url": "https://uxdesign.cc/ai-wont-tell-you-what-you-need-to-hear-your-idea-sucks-4266997980ca",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者批評「不用找使用者的使用者研究」：AI 編出來的受訪者（synthetic user）只是把模型的猜測套上人設，跟憑空想像 persona 一樣，最後只會附和團隊原本的假設。他舉自己團隊的實際訪談：一位媽媽說不會讓 AI 碰她的錢，AI 主持人聽到「資安疑慮」就會換下一題；但真人訪談者留了沉默，她才說出孩子住院時醫院被勒索軟體攻擊、病歷全消失的經歷，這才是真正的洞察。NN/g 也把口號改成「沒有真人研究的 UX 不算 UX」。對常被客戶要求縮減研究預算的工作室來說，這篇提供了很好的說服論點：AI 適合整理結構化資訊，開放式的 discovery 還是得找真人。"
+        },
+        {
+          "title": "How to lose a streak of loyal users",
+          "url": "https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "作者在課堂上讓學生看兩部 Duolingo 紀錄片，學生對同一家公司的形容從「溫暖、讓學習變有趣」翻轉成「貪心、只顧成長」。關鍵是 2025 年 4 月 CEO 宣布 AI-first：一個月推出 148 門新課、汰換約 10% 約聘譯者，甚至說願意接受「偶爾的小幅品質損失」。結果有用戶當眾刪 App、放棄上千天的連續學習紀錄，也有人發現翻譯錯誤，卻因為自己還在學、根本無從查證。作者的論點是：AI 會讓公司覺得「能做更多」，原本不能接受的妥協就變得好說服自己。對做產品策略的人來說，這是一個「效率決策會直接傷到品牌信任」的現成案例。"
+        },
+        {
+          "title": "Every blocker is a tool you haven’t built yet",
+          "url": "https://uxdesign.cc/every-blocker-is-a-tool-you-havent-built-yet-b29b12b7e5bb",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "一位新創設計師從修一個開關元件的小事開始，發現 AI 給的修法「看起來沒問題」才是真正的問題。他用建築師萊特（Frank Lloyd Wright）比喻：設計師像建築師，負責規劃每個細節，AI 是新的施工包商。他整理研究數據（例如 P&G 實驗中一個人加 AI 能追上沒有 AI 的團隊），並分享自己兩個月做的 10 個小工具：把客戶訪談轉成線框圖上的證據、一次產生 8 個設計方向、檢查元件在各種狀態和主題下的樣子等。重點是：任何重複又耗能的步驟，都值得做成一個自己的小工具。小工作室人力有限，這種「把瑣事自動化」的思路特別實用。"
+        }
+      ],
+      "buzz": "大家都在拆「AI 加速」的副作用：Duolingo 為了 AI-first 賠掉用戶信任，合成使用者讓研究變成自我確認，Jeff Patton 則說產品基本功沒變。比較正面的聲音是設計師可以用 AI 自己做小工具，把擋路的瑣事變成自己的槓桿。"
+    },
+    "brand": {
+      "articles": [
+        {
+          "title": "A designer should know their tools",
+          "url": "https://www.designweek.co.uk/a-designer-should-know-their-tools/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "《紐約時報》要求攝影師停用 Photoshop 2027，因為部分功能會在不明說的情況下用生成式 AI，檔案還會被標記成 AI 生成。作者說這不只是新聞攝影的事：Adobe 從 8 月起會自動在 AI 編輯過的檔案寫入無法關閉的 C2PA 紀錄，歐盟 AI 法案第 50 條和加州法規也要求揭露。而消費者很在意：Harris Poll 調查中 73% 的人比較不信任疑似 AI 做的廣告，63% 比較不想跟用 AI 廣告的品牌買東西。更麻煩的是 Photoshop 的移除工具有 Auto 模式，會自己決定要不要用 AI。對接案工作室來說，這是很具體的提醒：交件前要知道自己的檔案裡有沒有 AI 紀錄，也最好在合約或提案時就跟客戶談好 AI 能用到什麼程度。"
+        },
+        {
+          "title": "Sibling Rivalry rebrands Heisman to highlight year-round charitable mission",
+          "url": "https://www.designweek.co.uk/sibling-rivalry-rebrands-heisman-to-highlight-year-round-charitable-mission/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "Heisman 是美國大學美式足球最有名的獎盃，但大家不知道它其實也是全年運作的公益組織。Sibling Rivalry 在既有的品牌架構上，訂出品牌承諾「Excellence Moves Us」，把「卓越」從個人獎項改寫成群體共同追求；再延伸出 Heisman Club 的「Excellence Unites Us」、基金會的「Excellence Empowers Us」，每個子品牌共用一套系統，但各有自己的牌匾外框、配色和攝影規範。視覺上取材皮革紋、草皮、球衣織紋，並把獎盃人像簡化到能在各種尺寸使用。這是一個「用一句承諾串起母子品牌」的好範例，適合工作室遇到多事業線客戶時參考。"
+        }
+      ],
+      "buzz": "品牌圈這幾天在聊 AI 的透明度：AI 使用紀錄會跟著檔案走，消費者看到 AI 標記就不信任，設計師得先知道工具什麼時候偷偷用了 AI。另一邊是老品牌翻新的老題目，Heisman 用一套母子品牌系統，把只有獎盃的名聲擴大成全年的公益使命。"
+    },
+    "highlights": {
+      "summary": [
+        "「快」不等於「對」",
+        "合成使用者只會附和你的假設",
+        "接案前最好先跟客戶談好 AI 能用到哪裡"
+      ],
+      "product": [
+        "賠掉用戶信任",
+        "研究變成自我確認",
+        "把擋路的瑣事變成自己的槓桿"
+      ],
+      "brand": [
+        "AI 使用紀錄會跟著檔案走",
+        "消費者看到 AI 標記就不信任",
+        "一套母子品牌系統"
+      ]
+    },
+    "brand_cases": [
+      {
+        "title": "【神戸屋 Vol.3】忙しい毎日に寄り添う。「THE STAND BY KOBEYA」が目指すクイック＆スマートな新しいベーカリー像。",
+        "title_zh": "【神戸屋 Vol.3】陪伴忙碌的每一天：「THE STAND BY KOBEYA」想做的快速又俐落的新麵包店",
+        "url": "https://note.com/arence/n/ned890061e4a7",
+        "source": "八木彩（ARENCE note）",
+        "lang": "日文",
+        "published": "2026-08",
+        "category": "理念落地",
+        "brand_name": "神戸屋 THE STAND（百年麵包企業的車站小店型）",
+        "consultant": "八木彩・青田剛（ARENCE）",
+        "partial": false,
+        "cover_image": "https://assets.st-note.com/production/uploads/images/304467065/rectangle_large_type_2_4114f6f2a11c7405904e3ab7310eb37e.jpeg?fit=bounds&quality=85&width=1280",
+        "story": {
+          "problem": "神戸屋旗下有 10 個以上的品牌，彼此關係複雜。其中「THE STAND」是靠冷凍麵包技術、不需要大廚房的小店型，可以開在車站裡，但它的定位和形象一直不夠清楚，大家想到神戸屋還是寬敞的餐廳和麵包店。新店二子玉川店又剛好在一個「位置好但又深又暗又小」的空間。",
+          "approach": "ARENCE 先在整理 10 多個品牌的過程中，把 THE STAND 重新定位成「給忙碌上班族的快速、上質麵包」。接著先用三個詞定下 Look & Feel：玩心、俐落、休閒，再從 1920–30 年代的 Art Deco 找到「不靠多餘裝飾的機能美」當視覺語言。因為未來會開快閃店、車站小空間，他們用神戸屋的麵包當素材做出黑白幾何圖紋，讓再小的店也一眼認得出來。二子玉川店則反過來利用小和暗：不用既有的黑色，改用全灰色調，加上鏡面、不鏽鋼和反光天花板，讓店看起來更亮更大。",
+          "result": "以二子玉川店和 Vol.2 的神戸屋キッチン旗艦店當成兩種原型，訂出一份「空間設計規範」，之後各地開店都照這份骨架微調。但他們也坦白：所有直營店全部換新還要 5–10 年。",
+          "takeaway": "先用三個形容詞定下 Look & Feel，讓團隊和客戶在做任何視覺前先對齊感覺，這招隅室接案時可以直接用。另一個重點是：與其每家店從頭設計，不如做兩家對比鮮明的原型店，再整理成「必守骨架＋可調整範圍」的規範，客戶自己就能照著擴店。"
+        },
+        "guide": [
+          {
+            "heading": "為什麼現在要重新定義 THE STAND",
+            "body": "神戸屋的品牌翻新從整理 10 多個混雜的品牌開始，THE STAND 是其中負責接觸都市上班族的那一個。大家想到神戸屋通常是餐廳或大型麵包店，THE STAND 卻完全不同：它靠神戸屋自家的冷凍麵包技術，把麵包的美味鎖住，所以店裡不需要大廚房，可以開在車站內的小區塊。這不只讓營運更有效率，也替客人創造新價值：在忙碌的日常裡，不用等就能買到正統的好麵包。ARENCE 把它的定位收得更銳利，鎖定「沒時間在店裡慢慢待，但想在日常吃到好東西」的人，而新開的二子玉川店就是這個新樣貌的代表。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "先用三個詞定下品牌的感覺",
+            "body": "THE STAND 的靈感來自神戸屋社長桐山在紐約麵包攤的經驗，主要客群是辦公區的上班族。ARENCE 定品牌時有一個固定做法：先用文字訂出 Look & Feel，用語言抓住品牌的氛圍，讓整個團隊對要做出的形象有共識，再開始做各種設計。THE STAND 的三個關鍵詞是「玩心」「俐落」「休閒」，之後的空間、平面、購買體驗都照這三個詞來檢查。",
+            "quote_ja": "私たちはブランドを規定する時、最初にLook&Feelというキーワードを規定します。",
+            "quote_zh": "我們在定義一個品牌時，第一件事就是先訂出 Look & Feel 的關鍵詞。",
+            "image": {
+              "url": "https://assets.st-note.com/img/1786969679-i38McGuNIBmEfbpLdQ7ZqkJY.jpg?width=1200",
+              "caption": "THE STAND 的 Look & Feel：玩心、俐落、休閒三個關鍵詞"
+            }
+          },
+          {
+            "heading": "為什麼選 Art Deco 當視覺語言",
+            "body": "VI 的方向取自 Art Deco（裝飾藝術）。這是 1920–30 年代流行於歐美的風格，因 1925 年巴黎博覽會而擴散全球，特點是直線、圓形等幾何圖形，加上左右對稱的秩序感，把傳統美感和現代工業美融在一起。ARENCE 看中的是它「不靠過多裝飾、貼近城市速度與實用性」的現代機能美，剛好對上 THE STAND 服務忙碌上班族的世界觀。logo 就是在這個方向上做出來的。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://assets.st-note.com/img/1786969708-BgdRpPoiqODemWusNAUZXnwh.jpg?width=1200",
+              "caption": "THE STAND 的新 logo，帶有 Art Deco 的幾何感"
+            }
+          },
+          {
+            "heading": "用麵包做出一套小店也撐得起來的圖紋",
+            "body": "THE STAND 未來會出現在快閃店、車站小空間等各種場地，所以需要一個不管在哪都能一眼認出、又好延伸的圖形。ARENCE 以神戸屋的麵包本身為主題，組合幾何形狀，做出一套黑白圖紋。這套圖紋統一用在紙袋、塑膠袋、包材和店內牆面，讓即使很小的店，整個空間也能有存在感和一致的世界觀。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://assets.st-note.com/img/1786969729-zAIeNB1ljFhybO0if4DEpnWm.jpg?width=1200",
+              "caption": "以神戸屋麵包為主題、用幾何形組成的黑白圖紋"
+            }
+          },
+          {
+            "heading": "二子玉川店：把又小又暗變成優勢",
+            "body": "二子玉川店就在車站剪票口旁，位置極好，但空間又深又暗又小。ARENCE 的做法是想辦法把路過行人的視線吸進店裡：天花板用格狀排列的半鏡面燈泡，並塗上反光塗料，解決暗的問題，也讓店在車站裡變成顯眼的亮點。既有的 THE STAND 多半是黑色系的沉穩店面，但他們判斷在這個位置用黑色會太沉重，於是刻意提高明度，只用灰色一種色調。材料則選不鏽鋼、鏡面等會反光的素材，讓地板和牆面映出周圍景色和行人，把外部環境拉進來，小店也有延伸感。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "兩家原型店 → 一份空間設計規範",
+            "body": "ARENCE 把 Vol.2 介紹的旗艦店「神戸屋キッチン アトレ恵比寿店」和這家二子玉川店當成兩個對比鮮明的原型，整理出一份支撐未來展店的「空間設計規範」。之後不論車站小空間或期間限定快閃店，都能依地點特性微調，同時守住品牌的「らしさ」（品牌該有的樣子）和品質。他們認為「有一副必須守住的共同骨架，再依地點彈性調整」這套運作機制，是神戸屋能自己往下一個百年走的基礎。",
+            "quote_ja": "「守るべき共通の骨格」を持ちながら、立地ごとに柔軟にアジャストしていく。",
+            "quote_zh": "擁有一副「必須守住的共同骨架」，再依每個地點彈性調整。"
+          },
+          {
+            "heading": "兩年專案回顧：品牌翻新才剛開始",
+            "body": "從整理品牌、重新定義企業品牌、翻新旗艦「神戸屋キッチン」到 THE STAND，兩年專案告一段落，但 ARENCE 很坦白：老企業要讓所有直營店都換成新設計，還需要 5 到 10 年。品牌宣言「Be Playful」如果停止日常發信和新挑戰，也會慢慢變成空話。所以他們到現在仍持續和神戸屋討論下一步，例如能體現 Be Playful 的商品和店舗體驗企劃。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "ARENCE 想做的：站在經營身邊的品牌設計",
+            "body": "最後八木彩談到自己的立場：百年企業的品牌翻新不是否定過去，而是從尊重歷史、文化和現場的驕傲開始，把創業者的熱情、職人傳承的技術這些本質資產挖出來，翻譯成適合這個時代的語言和形狀。他們想當的不是只做漂亮表面的設計公司，而是面對經營者想法和現場實況、陪組織走完漫長變革的伴跑者。神戸屋的目標，則是從「做麵包、賣麵包的公司」變成「創造飲食文化的公司」。",
+            "quote_ja": "",
+            "quote_zh": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "daily_summary": "今天 Product 圈在談 AI 做出的第一版太快變成定案：先寫下設計規則再讓 AI 出圖，比事後「去 AI 味」有效得多；歐盟也把 AI 的人工監督介面寫進法律。Brand 這邊 Design Week 提醒，別讓流行趨勢報告直接寫進 brief，要讓趨勢配合品牌；品牌案例則是福岡的おこわ便當老店，靠翻家族史找到「讓人有活氣」這個核心，新品牌首店營業額是舊店的兩倍。",
     "jenny_wen": {
@@ -1434,178 +1608,6 @@
           {
             "heading": "長期成果：使命、手冊改版與「Maison」目標",
             "body": "伊東屋的使命是「讓創意的時刻更美、更舒服」。伊藤明說，他們想支援的不只是建築師、設計師這類職業，而是所有樂在工作、每天下點工夫的人。『伊東屋らしさ』這本冊子在 2024 年秋天（文章發表當時）要出改訂版，但主軸不變，只修細節。作者特別指出，很多品牌手冊一改版就整個翻新，讓員工無所適從；像伊東屋這樣不動主軸、慢慢打磨，才是鍛鍊品牌的好方法。伊藤明的長期目標是像巴黎那些「Maison」（老字號精品）一樣，從企劃、製造到販售一條龍。作者總結：為眼前的客人做東西、選東西，客人愛用之後累積信任，品牌價值就是這樣一點一滴養出來的。",
-            "quote_ja": "",
-            "quote_zh": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "daily_summary": "這兩天 Product 圈有一篇很值得工作室拿去提案用的文章：企業後台不該把所有資料平鋪成表格，要先把「著火」的問題排到最前面，另一篇則提醒，AI 讓做原型變得很快之後，真正稀缺的是知道哪個點子值得做的判斷。Brand 圈則在反省自己：設計讓買東西感覺像歸屬感，Adobe MAX 之後創作者也開始坦白對收入的焦慮。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "Send the Firefighters to the Fires",
-          "url": "https://uxdesign.cc/send-the-firefighters-to-the-fires-6cd7b1893ae7",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Francis Wu 指出，企業軟體的工作常常就是「一堆東西裡有幾個壞掉，去修好它」，介面卻還是把 400 筆資料照更新時間平鋪成表格，讓使用者自己找出那 12 個問題。他用 20 個服務的範例表說明：真正危急的兩筆藏在第 16、19 列，要使用者自己交叉比對健康狀態和重要等級才看得出來；改成「先處理著火的」排序，同一份資料就變成能直接行動的清單。他分析這種設計會一直出現，是因為企業軟體的買家不是使用者、時間排序不用設計成本、儀表板是做給 demo 看的。解法包括：設計「嚴重度」而不只是狀態、正常的項目用一個數字加時間戳總結（讓安靜是可信的）、從問題直接連到調查。對做 B2B 後台、SaaS 的案子，這篇的論點和參考文獻（泰勒的例外管理、工業控制室的 ISA-101 標準）可以直接拿去說服客戶。"
-        },
-        {
-          "title": "What is a researcher’s worth?",
-          "url": "https://uxdesign.cc/what-is-a-researchers-worth-ea14c95c6d12",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "社會學背景的研究員 Matt Rafalow 認為，研究員一直在為自己的價值辯護，問題不在 AI，而在組織怎麼面對「不方便的真相」。他用影集《矽谷》的焦點團體橋段說明：主管不喜歡結果時，就開始挑剔研究方法；現在 AI 合成使用者更讓團隊可以找一面「永遠同意你的鏡子」。他也自我檢討，業界研究過去用訪談人數、洞察數量、簡報份數來證明價值，反而讓這份工作容易被簡化成成本。核心結論是：AI 讓一週做出 20 個原型變得容易，速度不再稀缺，知道哪個點子真的符合人怎麼生活才是。對接研究案的工作室來說，這是向客戶說明「為什麼還需要真人訪談」的好論述。"
-        },
-        {
-          "title": "UI edge cases: A reference guide",
-          "url": "https://uxdesign.cc/ui-edge-cases-a-reference-guide-e778061588ef",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "作者 Adir SL 在客戶的 AI 工作流程工作坊上被問：「既然要我們幫 AI 檢查邊界情況，為什麼不一開始就給它一份清單？」於是整理出這份清單，交給客戶後確實讓 AI 生成的程式碼更好用。清單分五大類：內容（空狀態、超長文字、無法斷行的網址、0／1／多的單複數、翻譯後變長 40%）、狀態（載入、錯誤、權限、資料過期）、輸入（焦點、重複點擊、貼上）、版面（極端螢幕、縮放、安全區域）、系統（深色模式、減少動態、離線）。每一項都寫了怎麼測、怎麼修。工作室可以直接把它改成自己的交付檢查表，或放進給 AI 的規則檔裡。"
-        },
-        {
-          "title": "How 1Password uses Figma Make to design for trust and certainty",
-          "url": "https://www.figma.com/blog/1password-figma-make/",
-          "source": "Figma Blog",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "這是 Figma 的客戶案例，宣傳味道不輕，但流程細節值得參考。1Password 的設計系統團隊花了約 8 個月，把 20 年累積的設計規範（文案、原則、元件、字體理由）整理成 AI 讀得懂的資料，讓 AI 和設計師守同一套規則。他們另外做了一個只有前端的原型練習場，元件對應 Figma 元件庫，設計師用下拉選單就能換按鈕樣式，不用寫程式。因為安全產品的價值在「確定感」，他們改用會真的動的程式原型、放滿資料的密碼庫去做使用者測試，避免測試者卡在只做好理想路徑的假原型裡。文中唯一的數字是 AI 改了約 30 處、對了 8 成，沒有談失敗或取捨，讀的時候要打點折扣。"
-        }
-      ],
-      "buzz": "這兩天 Product 圈的共同主題是「AI 把做的速度拉高之後，判斷誰來負責」：有人主張介面要先替使用者做好排序，研究員的價值在於帶來讓團隊不舒服的真相，也有團隊開始把設計規範寫成 AI 讀得懂的格式。速度不再稀缺，判斷力才是。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "How graphic design makes buying feel like belonging and brands feel like community",
-          "url": "https://www.itsnicethat.com/articles/pov-graphic-design-helped-monetise-loneliness-creative-industry-161126",
-          "source": "It's Nice That",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "紐約的藝術指導 Glikeriya（曾共同創辦一家地下電子音樂俱樂部）在 POV 專欄提出：現實生活的社群和第三空間在消失，App 和品牌就用親切的介面借用人際關係的溫度來賣服務。她舉 Porto Rocha 為 Tinder 做的新識別為例，鼓勵感十足的字體和虛構專欄作家「T」，讓付費加速曝光的功能看起來像是在關心你，把不安變成可以買的東西。她也對照俱樂部文化：海報和音樂是邀請大家一起來的，VIP 區則是收錢賣排他感，卻仍然要靠人群撐場。結論是設計師不能只領「讓品牌有人味」的功勞、卻不管後果；做識別時要想清楚這個品牌承諾了什麼關係，以及服務是否真的做得到。"
-        },
-        {
-          "title": "'It's going to be scary': a week on from Adobe MAX 2026, creatives get honest about the future",
-          "url": "https://www.creativeboom.com/insight/its-going-to-be-scary-a-week-on-from-adobe-max-creatives-get-honest-about-the-future/",
-          "source": "Creative Boom",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "Creative Boom 編輯 Katy Cowan 自己是 AI 使用者，看完 Adobe MAX 的實驗功能展示卻覺得「有點想吐而不是興奮」，於是在 LinkedIn 問了一圈創作者。回答很具體：插畫家 Ana Moreno Chávez 的案量從一個月 3 到 5 件掉到一年 3 到 5 件；多人擔心客戶開始期待「又快又差不多就好」，也擔心多改一輪、多試一次這種摩擦消失後作品會變差，新人練功的雜事被 AI 拿走後資深的人要從哪裡長出來。Adobe 副總 Eric Snowden 則說 AI 圖仍需要專業修圖收尾。對小工作室的啟發是：要向客戶說明多一輪打磨的價值、想清楚怎麼帶新人，並對使用 AI 保持透明。"
-        },
-        {
-          "title": "Turner Duckworth dips Maker's Mark's new identity in red wax",
-          "url": "https://www.creativeboom.com/news/turner-duckworth-dips-makers-marks-new-identity-in-red-wax/",
-          "source": "Creative Boom",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "波本威士忌 Maker's Mark 在 2021 年請 Turner Duckworth 做了一套以「畫出來的蠟滴」為核心的識別，五年後又找回同一家公司改版。這次的關鍵轉向是：既然品牌有整桶的封瓶紅蠟，就別再畫蠟，直接用真的。他們把小麥、美國橡木年輪、自家農場的植物壓進紅蠟裡做成新圖案，字體則參考創辦人 Margie Samuels（當年設計瓶身、標籤、手工封蠟的人）的手寫字。這篇偏發表稿，缺少過程和取捨細節，但「從品牌自己的材料和創辦人故事裡長出識別元素」這個思路，很適合拿來跟有工藝背景的客戶溝通。"
-        }
-      ],
-      "buzz": "Brand 圈這兩天在反省設計的責任：品牌把溫暖的關係感包裝成付費服務，設計師要為自己做出的承諾負責；Adobe MAX 之後，創作者坦白案量變少、客戶開始期待又快又差不多就好。案例方面，Maker's Mark 用真的蠟取代插畫，示範從品牌自己的材料裡找識別。"
-    },
-    "highlights": {
-      "summary": [
-        "先把「著火」的問題排到最前面",
-        "知道哪個點子值得做的判斷",
-        "設計讓買東西感覺像歸屬感"
-      ],
-      "product": [
-        "判斷誰來負責",
-        "讓團隊不舒服的真相",
-        "速度不再稀缺，判斷力才是"
-      ],
-      "brand": [
-        "設計師要為自己做出的承諾負責",
-        "又快又差不多就好",
-        "用真的蠟取代插畫"
-      ]
-    },
-    "brand_cases": [
-      {
-        "title": "スープを主役に変えた！常識破りのファストフード店：読んで分かる「カンブリア宮殿」",
-        "title_zh": "把湯變成主角！打破常識的速食店：用讀的「寒武紀宮殿」",
-        "url": "https://www.tv-tokyo.co.jp/plus/business/entry/2021/024206.html",
-        "source": "テレ東プラス（カンブリア宮殿）",
-        "lang": "日文",
-        "published": "2021-07",
-        "category": "長期成果",
-        "brand_name": "Soup Stock Tokyo（スマイルズ，湯品專賣連鎖）",
-        "consultant": "遠山正道（スマイルズ創辦人）",
-        "partial": false,
-        "cover_image": "https://tv-tokyo.imgix.net/plus/business/images/yomu_20210729_thum.jpg?auto=format,compress",
-        "story": {
-          "problem": "遠山正道在三菱商事時期覺得「速食」已經變成「便宜沒好貨」的代名詞，想做一家寧可貴 200 円也要好吃的湯品速食店。1999 年第一家店開在台場 Venus Fort，天天排隊，但開業第 6 年（2004 年 7 月）東京高溫 39.5 度，熱湯沒人想喝，連鎖店幾乎全部轉為赤字。",
-          "approach": "創業前，他花 3 個月寫了一份 13 頁、密密麻麻的企劃書，不是寫市場分析，而是寫「店開了以後的某一天會發生什麼」：中午排隊的人潮、店員的打扮、甚至未來和 JAL 合作的機上湯品，用連續場景逼自己把店名、菜單、價格、制服全部想清楚。危機時，他回頭翻數據，發現唯一業績成長的店，偷偷把杯裝咖哩淋在飯上當咖哩飯賣。公司內部對「湯品店要不要賣咖哩飯」意見對半，遠山自己也偏反對，最後決定「跟隨成功的現場聲音」。",
-          "result": "2004 年 8 月咖哩飯上菜單後業績回升，咖哩至今佔營收約 2 成；企劃書裡寫的 JAL 機上湯品也在 2008 年實現。到 2021 年，全國 65 家店、一年賣出 832 萬杯湯、年營收約 93 億円，家用冷凍湯更成長到營收的 4 成。",
-          "takeaway": "用「未來某一天的場景」寫品牌提案，比條列定位更能逼出所有細節，也更容易讓決策者讀懂，隅室可以試著把品牌提案的一頁改成這種敘事。另一個教訓是：理念講得再好，沒有和現場數字、教育管理接起來就會在危機時露餡；品牌守則要留一個「現場證明有效就可以破例」的機制。"
-        },
-        "guide": [
-          {
-            "heading": "一家讓女生一個人也敢走進去的速食店",
-            "body": "Soup Stock Tokyo 的基本組合是飯加湯：一杯湯的套餐 814 円，選兩杯小杯湯的套餐 1,012 円（2021 年價格）。它把原本是配角的湯變成主角，客人有 8 成是女性，疫情期間「一個人吃飯」的需求又讓它更受歡迎。夏季前三名是冷湯維琪湯（原本只是夏季限定，因為太受歡迎變成全年供應）、不用甜菜改用炒到焦糖色洋蔥加醬油的「東京羅宋湯」，第一名是招牌龍蝦濃湯。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "兩個讓客人一直回來的秘密：高級食材和永遠在換的菜單",
-            "body": "龍蝦濃湯用的是加拿大愛德華王子島的龍蝦（在日本一隻 3,000 円起跳），在靜岡的合作工廠把蝦頭打碎和蔬菜慢燉，再倒進 VSOP 白蘭地，不加防腐劑。湯底冷凍送到各店，店裡只要加熱、調味，點餐後約 1 分鐘就能出餐，把現場作業簡化到最少。另一個秘密是變化：店裡 8 種湯每週輪換，大約每月推一款新湯，累積超過 300 種。研發團隊會買形狀不漂亮但味道一樣的「規格外」高級食材（例如一公斤 3,500 到 4,000 円的北海道白蘆筍），高湯一律用昆布、香菇等天然食材，靠這樣在好食材和合理價格之間取得平衡。",
-            "quote_ja": "",
-            "quote_zh": "",
-            "image": {
-              "url": "https://www.tv-tokyo.co.jp/plus/business/images/yomu_20210729_01.jpg",
-              "caption": "Soup Stock Tokyo 概況圖：全國 65 家店、高級食材、每週換菜單，一年賣 832 萬杯湯，年營收約 93 億円"
-            }
-          },
-          {
-            "heading": "起點：一份寫「未來某一天」的 13 頁企劃書",
-            "body": "遠山說自己天生「愛唱反調」：他喜歡玉米濃湯，卻到現在都沒推出普通的玉米濃湯，因為太大眾了做不下去。35 歲還在三菱商事時，他對「速食等於便宜沒好貨」感到不滿，認為比起便宜 20 円，他寧願貴 200 円吃到真正好吃的東西。他花 3 個月寫了 13 頁、全是文字的企劃書，內容是描寫店開起來之後的場景，例如某家分店中午的人龍從 11 點半排到 1 點半，大家買了坐在噴水池邊吃；甚至寫到未來和 JAL 合作的機上湯品。他的理由是：店名、菜單、價格、店員穿什麼，全部都要先決定，才畫得出一幅畫面。企劃書在三菱商事經營層面前得到「有意思」的評價而成真；之後店真的照著企劃書一間間開起來，2008 年 JAL 機上湯品也實現了。同年他從三菱商事獨立。",
-            "quote_ja": "全部決まっていないと1枚の絵は描けない。シーンの連続なんです",
-            "quote_zh": "全部都決定好，才畫得出一幅畫面。（企劃書）就是一連串的場景。"
-          },
-          {
-            "heading": "最大危機：2004 年的酷暑，幾乎全部店轉為赤字",
-            "body": "1999 年第一家店在台場 Venus Fort 開幕，從早到晚排 15 公尺。遠山坦言，其實是 Venus Fort 這個商場本身太紅。也因為這家旗艦店暑假有全國觀光客、又有冷氣，夏天業績不掉，公司一直沒有發現夏天是弱點，也沒有準備對策。直到開業第 6 年的 2004 年 7 月，東京測到 39.5 度高溫，熱湯沒人想喝，連鎖店幾乎全部轉為赤字。遠山形容那是他第一次因為錢而感到恐懼，怕赤字像無底沼澤一樣一直下去。",
-            "quote_ja": "初めてお金で恐怖を感じました",
-            "quote_zh": "我第一次因為錢而感到恐懼。"
-          },
-          {
-            "heading": "轉機：一家店偷偷賣的咖哩飯",
-            "body": "走投無路時重看業績數據，發現只有一家店在成長。原來當時就有用湯杯裝的咖哩，那家店瞞著總部把咖哩淋在飯上，當咖哩飯賣。要不要把咖哩飯放上菜單，公司開會時贊成和反對各半。遠山自己也偏向反對，他認為「我們是一家湯品店」是很重要的品牌元素。但他最後決定跟隨已經被證明成功的現場聲音。2004 年 8 月咖哩飯上菜單，大受歡迎；到 2021 年，每週 8 種菜單裡一定有咖哩，咖哩撐起約 2 成營收，研發團隊還做出全植物性、冰著吃也不會凝固的冷咖哩來對付夏天。",
-            "quote_ja": "成功した現場の声に従おう",
-            "quote_zh": "跟隨已經成功的現場聲音吧。",
-            "image": {
-              "url": "https://www.tv-tokyo.co.jp/plus/business/images/yomu_20210729_02.jpg",
-              "caption": "「拯救危機的咖哩飯」時間軸：2004 年酷暑多數店赤字，從數據找到偷賣咖哩飯的店，8 月正式上菜單後業績回升，經營方針轉為也重視營收數字"
-            }
-          },
-          {
-            "heading": "危機揭露的真問題：只講理念，沒有管理",
-            "body": "遠山反省，他一直說比起營收，更重視和客人的溝通與共感；但這次危機把教育訓練、管理、以及他刻意不談的營收觀念，所有沒做好的地方全部暴露出來。之後他開始也重視營收數字，並持續強化夏天的咖哩策略。同時，品牌也從店面延伸出去：「在家吃的 Soup Stock Tokyo」冷凍湯在百貨地下街和網路販售，隔水加熱 5 分鐘就是店裡的味道，加上疫情宅經濟，已經成長到營收的 4 成，變成事業支柱。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "同一套思路，長出 12 個事業",
-            "body": "到 2021 年，スマイルズ經營 12 個事業，每個都有很清楚的個性：大人小孩都滿足的家庭餐廳「100本のスプーン」、用京都西陣織做領帶的「ジラフ」，以及銀座的海苔便當專賣店「刷毛じょうゆ 海苔弁山登り」。海苔便當店是員工自己提案的，用有明海苔的稀有頭摘、店內現做、每片海苔用刷子刷醬油；2017 年開第一家店，2021 年 4 月獨立成公司。從員工升任社長的我妻義一說，董事會曾嚴厲追問「這能變成生意嗎」，是遠山的一句「好玩的事就儘管去做」推了他一把。主持人村上龍在後記點出：スマイルズ的事業都不把客人當成「一群人」，而是當成一個個的「個人」，用共感和浪漫去連結。",
             "quote_ja": "",
             "quote_zh": ""
           }
