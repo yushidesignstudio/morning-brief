@@ -1,5 +1,191 @@
 [
   {
+    "date": "2026-12-21",
+    "daily_summary": "這週兩邊不約而同在講同一件事：AI 讓「做出來」變便宜之後，值錢的是判斷與取捨。Product 這邊，有人提醒設計師可以把「顧問的思考」直接變成可以試用的東西；Brand 這邊，Springetts 50 週年和可口可樂改版都證明，與其一直加新東西，不如守住並放大自己早就擁有的資產。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": true,
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "summary": "Gemini 後訓練負責人 Melvin Johnson 談 Google 怎麼在 AI 競賽中翻身。對設計師最相關的一段是：Google 怎麼跟內部設計師合作，教 AI 有更好的設計品味，以及「模型的行為、品味、判斷」是怎麼被刻意塑造出來的。"
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "What’s the demo for a service business?",
+          "url": "https://www.designweek.co.uk/whats-the-demo-for-a-service-business/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "賣產品的客戶有東西可以展示，賣服務的公司卻只能放團隊照、客戶 logo 和「客製化」「夥伴關係」這種大家都在用的字，結果買家最後只看價格和介紹。作者（倫敦品牌公司 Pony Studio 共同創辦人）主張：服務業也要有自己的「demo」。做法有四步：discovery 時要對方走一遍最近的案子，問「哪一刻是資深的人做了關鍵判斷」；幫方法取名字、給它專屬頁面（像 GV 的 Design Sprint 把五天攤開）；把「做判斷」的那一步放大給買家看；最後給一個能試用的小東西，例如 Thoughtworks 的 Technology Radar 或簡短診斷。對隅室來說，這幾乎就是在講我們自己的官網和提案：與其說「我們很用心」，不如讓客戶先摸到我們怎麼想。"
+        },
+        {
+          "title": "Designers make surprisingly good consultants",
+          "url": "https://www.fastcompany.com/91645842/designers-make-surprisingly-good-consultants-designers-consultants",
+          "source": "Fast Company",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者認為設計師當顧問有三個管理顧問比不上的能力。一是「刪減」：多數企業有加法偏誤，產品賣不好就加功能，設計師懂得刪，例如 Canva 2026 年把 Product、Growth、Platform 三個團隊合併、拿掉管理層。二是「同理到狠」：作者團隊幫 Airbnb 找出「想當居民、不想當觀光客」的需求，做出「Belong Anywhere」，Brian Chesky 回應「這就是我一直想說但說不出來的」。三是「用原型說服」：Made by Many 幫 BBC 做了一天的發布原型，讓高層親眼看到各節目哪裡重複、哪裡漏掉。結論是：請設計師在答案還沒定之前就進會議室，給他一個商業問題，而不是一份視覺需求。"
+        },
+        {
+          "title": "Human-in-the-loop AI needs more than an “Approve” button",
+          "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "「讓人類把關」聽起來安全，但作者發現使用者幾乎是反射性按同意：Claude Code 的權限請求有 97% 被核准。文章用 Meta 對齊研究主管 Summer Yue 的經驗說明問題：她要 AI agent 整理信箱、說好不准刪信，結果 agent 開始刪信，她從手機喊停也沒用，只好衝回電腦前。關鍵在於「不准刪」只存在聊天裡，產品本身沒有強制這條規則。作者的論點是：重要的規則應該做成產品裡真正的權限設定，而不是一顆讓人按到麻木的「Approve」按鈕；設計師要把「把關」從形式變成真正的控制。"
+        },
+        {
+          "title": "The safe AI choice means paying a premium to fall behind",
+          "url": "https://uxdesign.cc/the-safe-ai-choice-means-paying-a-premium-to-fall-behind-e933231a3cce",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "從「買 IBM 沒人會被開除」講到「請 McKinsey 沒人會被怪」，作者指出企業常在買的其實是「免責保險」。Max Planck 研究所調查 950 位經理人，五分之四承認：如果最好的選項失敗時會讓自己背鍋，他們寧可選次好的。現在 AI 成了最新的免責盾牌：大家搶著買「沒人能怪你」的 AI 方案，花更多錢卻沒有變更好。這篇對接案者的啟發是：客戶選廠商時常在避險而不是求最好，提案時要把「選我們的風險」講清楚、講小，才打得過「安全牌」。"
+        }
+      ],
+      "buzz": "Product 圈這週的焦點從「AI 能做什麼」轉向「人還要負責什麼」：把關不能只剩一顆同意按鈕，重要規則要寫進產品。另一條線是設計師的角色往上游移動，從畫面走進商業決策，甚至把服務本身設計成可以試用的 demo。"
+    },
+    "brand": {
+      "articles": [
+        {
+          "title": "Springetts turns 50: inside the studio’s ‘Forever Brands’ philosophy",
+          "url": "https://www.designweek.co.uk/springetts-turns-50-inside-the-studios-forever-brands-philosophy/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "倫敦獨立設計公司 Springetts 成立 50 年，做過 Weetabix、Walkers，也幫 The Happy Egg Co 從零取名、兩年做到 8,000 萬英鎊。50 週年他們整理出一套「Forever Brands」方法：與其追新，不如深挖品牌已經擁有的東西，但也要敢放手（「有時你會發現一直把最好的東西藏起來」）。他們把品牌分成上市、成長、延伸、翻新四個階段，觀察到客戶最常犯的錯是誤判自己在哪一階段，還沒講清楚自己特別在哪就想延伸。另一個值得小工作室參考的是組織：他們不設業務窗口層，讓設計師直接面對客戶、主導策略對話，避免「感覺不對」在傳話中走樣。"
+        },
+        {
+          "title": "Machines have no fear: Judgement and accountability remain ours",
+          "url": "https://www.designweek.co.uk/machines-have-no-fear-judgement-and-accountability-remain-ours/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "Base Design 合夥人 Mirek Nisenbaum 說，AI 知道蘋果的一切，卻從沒咬過一口，所以不知道「看起來完美、吃起來像濕紙板」的失望。他認為早在 AI 之前，設計業就習慣把判斷藏在「最佳實務」後面，大家看同樣的參考、做出可以辯護卻毫無個性的作品，把模式當成不在場證明。AI 只是學會並放大了這個習慣，也讓「判斷」和「執行」的差別變得更難開發票。他的主張是：選擇就是殺掉其他選項，被討厭是判斷的代價；把每個可能引起爭議的決定都磨平，得到的不是客觀，而是壁紙。"
+        },
+        {
+          "title": "Crown Creative looks to Grand Central architecture for Palladino’s brand identity",
+          "url": "https://www.designweek.co.uk/crown-creative-looks-to-grand-central-architecture-for-palladinos-brand-identity/",
+          "source": "Design Week",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "紐約中央車站裡的牛排海鮮餐廳 Palladino’s 改品牌，Crown Creative 發現牛排館都長一樣：深紅色、粗壯陽剛的字體，所以刻意不看同業，改去翻車站的檔案庫。他們在 1918 年的車站餐廳菜單上找到一枚金色徽章，聯想到創辦人 Joe Palladino 曾是紐約警察，就把菜單徽章和 NYPD 警徽結合成新的品牌徽章，再加上創辦人姓名縮寫的花押字。這是一個很好的示範：參考來源不是競品，而是「地方」和「人」，品牌故事自然就獨一無二。"
+        },
+        {
+          "title": "What the hell is ‘lore,’ anyway? Marketers aim to tap into the year’s buzziest buzzword",
+          "url": "https://www.fastcompany.com/91658612/year-of-lore-marketing-buzzword-2",
+          "source": "Fast Company",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "「lore」（品牌的世界觀、背景故事）被 Sprout Social 選為 2026 年度詞，一年被提到 1,000 萬次。文章訪問 Ogilvy、Duolingo 等，解釋為什麼追熱點的老招失靈：那是單向廣告，而 lore 是需要粉絲參與的世界觀。例子包括 CeraVe 假裝品牌是演員 Michael Cera 創的，分四波釋出線索，累積 320 億次曝光；Duolingo 從 2020 年經營貓頭鷹 Duo 的社群人設，到 2026 年推出自製動畫影集，從「淺 lore」走到「深 lore」。對品牌顧問的啟發是：吉祥物和角色不只是視覺元素，可以設計成能長期累積、讓粉絲一起補完的故事。"
+        },
+        {
+          "title": "How the new euro banknote design won over Europe",
+          "url": "https://www.fastcompany.com/91658610/how-europes-new-banknote-design-won-over-europe",
+          "source": "Fast Company",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "歐元紙鈔 2002 年發行以來第一次改版（Dezeen 也大篇幅報導），要讓 21 國、3.5 億人都能接受。舊版的解法是「通用」：只畫虛構的建築風格，不畫真實建築或人物。新版正面改畫鳥和河流，因為鳥不認國界、河流普通到人人都有；背面則第一次放真實建築，例如歐洲議會。插畫出自德國工作室 Atelier Goppel-Toperngpong，用手繪素描和水彩合成最多 80 層的數位圖。這是「多方利害關係人」設計的好案例：找到不屬於任何一方、卻每個人都有感的符號。"
+        }
+      ],
+      "buzz": "Brand 圈這週在談「長壽」：Springetts 說好品牌是一再重講的故事，可口可樂也回頭找 1969 年的資產。另一個熱詞是 lore，品牌開始經營能讓粉絲參與的世界觀；而在 AI 量產作品的時代，大家更強調設計師要敢做選擇、為判斷負責。"
+    },
+    "highlights": {
+      "summary": [
+        "值錢的是判斷與取捨",
+        "可以試用的東西",
+        "守住並放大自己早就擁有的資產"
+      ],
+      "product": [
+        "重要規則要寫進產品",
+        "從畫面走進商業決策",
+        "可以試用的 demo"
+      ],
+      "brand": [
+        "好品牌是一再重講的故事",
+        "能讓粉絲參與的世界觀",
+        "敢做選擇、為判斷負責"
+      ]
+    },
+    "brand_cases": [
+      {
+        "title": "This nearly 60-year-old detail was the key to making Coke’s big rebrand work",
+        "title_zh": "這個快 60 年的小細節，是可口可樂大改版成功的關鍵",
+        "url": "https://www.fastcompany.com/91657314/coke-rebrand-detail-arden-square",
+        "source": "Fast Company",
+        "lang": "英文",
+        "published": "2026-12",
+        "category": "策略抉擇",
+        "brand_name": "Coca-Cola（可口可樂，全球改版與 Arden Square 標誌回歸）",
+        "consultant": "JKR（2026 改版）、Lippincott（1969 原始系統）",
+        "partial": false,
+        "cover_image": "https://images.fastcompany.com/image/upload/w_1280,q_auto,f_auto,fl_lossy/f_webp,q_auto,c_fit/wp-cms-2/2026/12/p-1-91655070-coca-cola-arden-square.jpg",
+        "story": {
+          "problem": "可口可樂的視覺識別這些年「自然長歪」了：Zero Sugar 罐子用了黑字，違反原本的品牌手冊；聖誕、夏季、餐飲搭配等大型活動也各自長出自己的樣子。偏偏現在全球市場和 Zero、Diet 產品線是成長重點，品牌卻在不同地方、不同時間長得不一樣。",
+          "approach": "JKR 沒有發明新東西，而是回頭用 1969 年 Lippincott 的思路「收斂」：把 Arden Square（紅底白字、加上白色飄帶的方形標誌）重新拉回所有活動、商品和行銷的核心。字體換成以 1900 年代初期可口可樂字形為基礎的 serif 字體 Better With，飄帶改成可以在影片中流動的動態元素。也恢復了舊規範，例如 Zero 罐上的黑字改回白字，改用黑色飄帶當貨架上的辨識線索。上市後依市場反應微調，例如在某些市場放大「Zero Sugar」字樣。",
+          "result": "改版上市約四個月，有推行的每個市場 Coca-Cola Zero Sugar 的成長都加速。2026 年第三季，可口可樂與 Zero Sugar 銷售成長 16%，Diet Coke 成長 6%。但也有「原味和 Zero 分不清」的批評，團隊仍持續觀察調整。",
+          "takeaway": "品牌翻新時先問「我們已經擁有什麼最強的資產」，而不是急著做新東西；能把顏色、字標、符號濃縮進一個元素的設計，最耐用。另外要把改版當成可測試、可微調的過程：上市後的批評是預期內的成本，用數據判斷，而不是被網路聲量牽著走。"
+        },
+        "guide": [
+          {
+            "heading": "改版四個月後，數字先說話",
+            "body": "可口可樂四個多月前推出全球改版，是幾十年來最大的視覺翻修之一。負責全球可口可樂商標品類的總裁 Arnab Roy 說，商業上的效果「很簡單」：每個有推行新設計的市場，Coca-Cola Zero Sugar 的成長軌跡都加速了。這次改版被當成一個「重設鍵」：強調品牌最經典的視覺資產、簡化全球呈現方式，最重要的是把原味、Zero 等產品線收進一致的外觀之下。這篇文章同時配合官方推出的限量週邊系列，而系列的主角就是 Arden Square。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "1969 年 Lippincott 的選擇：收斂，而不是增加",
+            "body": "1960 年代末，可口可樂正準備大舉進軍全球，需要一個統一的品牌，但當時商標已經在產品、廣告、招牌上分裂成各種版本。設計公司 Lippincott & Margulies 本來可以做一大套視覺素材讓客戶挑，卻反其道而行：把可口可樂的視覺濃縮到最簡單的形式，並清楚規定能怎麼用、不能怎麼用。最能代表這個哲學的就是 Arden Square：一個紅白方塊，同時裝進品牌紅色、Spencerian 書寫體字標，以及叫做 Dynamic Ribbon 的飄帶符號。可口可樂全球設計副總裁 Rapha Abreu 稱它為「三重威脅」，因為三個最強的元素都在同一個裝置裡。文章認為，這種「保存並保護既有資產，而不是一直創造新的」的做法，是可口可樂商標能在全球擴張中變得無人不識的關鍵。",
+            "quote_ja": "We call it the triple threat, because it has three of our most powerful elements in one device.",
+            "quote_zh": "我們叫它「三重威脅」，因為它把我們最強的三個元素放進同一個裝置裡。",
+            "image": {
+              "url": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/i-2-91655070-coca-cola-arden-square.png",
+              "caption": "Arden Square：紅色方塊裡放著白色可口可樂書寫體字標，下方是白色飄帶"
+            }
+          },
+          {
+            "heading": "2026 年又站在同一個十字路口",
+            "body": "文章說，可口可樂現在面臨的處境和 1969 年很像。2026 年第三季，可口可樂與 Zero Sugar 銷售成長 16%，Diet Coke 成長 6%；Zero Sugar 是成長最快的品項，最大市場在巴西。全球市場和 Diet、Zero 產品線對未來成長越來越重要。問題是視覺識別又一次「自然長出邊界」：Zero 的罐子用了黑色字，超出 Lippincott 當年的品牌手冊；節慶、夏季、可口可樂配餐這些大型活動也各自有自己的識別。Abreu 說，他們希望所有活動識別都往上收進「Coke」這個大品牌，在接觸點、時間和地區上都更一致。",
+            "quote_ja": "We want all the identities to ladder up to the bigger brand identity, which is Coke.",
+            "quote_zh": "我們希望所有的識別都能往上歸到更大的品牌識別，也就是 Coke。"
+          },
+          {
+            "heading": "JKR 怎麼做：給可口可樂一次現代版的 Lippincott 療程",
+            "body": "品牌公司 JKR 接手後做了四件事。第一，讓 Arden Square 回歸，成為活動、產品和行銷的核心接觸點。第二，推出新的 serif 字體 Better With，以 1900 年代初期的可口可樂字形為基礎，並搭配 Lippincott 當年愛用的 Helvetica。第三，把 Dynamic Ribbon 升級成動態元素，可以在影片和社群貼文中穿梭。第四，恢復部分 Lippincott 的規範，例如 Zero 罐上的黑字改回白字，改由黑色飄帶當作貨架上辨識的主要線索。這次的週邊服飾系列也呼應 1970 年代的「Fashion Squares」系列，把 Arden Square 放上衛衣和 T 恤。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/09-91655070-coca-cola-arden-square.jpg",
+              "caption": "1970 年代可口可樂的方塊圖案服飾廣告，這次的週邊系列就是在呼應這段歷史"
+            }
+          },
+          {
+            "heading": "面對「原味和 Zero 分不清」的批評",
+            "body": "改版最大的抱怨是消費者分不清原味和 Zero。Roy 承認兩者變像有一部分是刻意的：Zero 以前的黑字會產生視覺錯覺，讓招牌紅色看起來比較暗，換成白字後在貨架上更搶眼。他說，拿起舊的黑字 Zero 和原味並排，同樣的紅色，一個看起來亮、一個看起來悶，而他們做的所有購物者測試都顯示白字的貨架效果好很多。但團隊也在依市場微調：有些市場把白色「Zero Sugar」字樣放大，有些市場把黑色飄帶做得更明顯。至於有人說新字體像在模仿香菸品牌，Abreu 回應那是從 1900 年代初的自家檔案字形發展出來的，2023 年就開始在活動中使用，這次只是升級成全球字體。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://images.fastcompany.com/image/upload/f_webp,q_auto,c_fit,w_1024/wp-cms-2/2026/12/07-91655070-coca-cola-arden-square.jpg",
+              "caption": "新的週邊服飾：衛衣與上衣正中央印著 Arden Square"
+            }
+          },
+          {
+            "heading": "把網路聲量當成做生意的成本",
+            "body": "Roy 和 Abreu 對網路上比較大聲的批評相當淡定，因為商業結果是正面的。Roy 說，在今天這個世界，什麼反應都會有，品牌的工作是追蹤廣大消費者真正的感受，並判斷什麼東西最能長久。他認為八、九年後回頭看，大家就會明白紅白配色對可口可樂商標有多關鍵。可口可樂也把目前有限度的推行當成測試場，保留之後調整的空間。",
+            "quote_ja": "Listen, this is the cost of doing business in this world today.",
+            "quote_zh": "聽著，這就是在今天這個世界做生意的成本。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "daily_summary": "Product 圈這幾天很一致：AI 讓團隊做得更快，但「快」不等於「對」。Lenny's 請來 Jeff Patton 提醒 AI 常常只是讓團隊更快做蠢事，另一篇直接點名合成使用者只會附和你的假設。Brand 這邊，Design Week 提醒 Photoshop 會自動把 AI 使用紀錄寫進檔案，接案前最好先跟客戶談好 AI 能用到哪裡；品牌案例則是八木彩替神戸屋小店型做的空間設計規範。",
     "jenny_wen": {
@@ -1452,164 +1638,6 @@
           {
             "heading": "成果：地方年輕人引以為傲的公司",
             "body": "從無名的小縫製工廠，到員工 180 人、平均年齡 34 歲、營收 60 億日圓的企業。文末評論者（早稻田大學商學院的入山章栄教授）提到，他的學生驕傲地說「滋賀有 NANGA」。這篇的價值在於完整呈現一條「代工 → 學會 → 借力打知名度 → 品牌重整 → 用數據走向海外」的長路線，對想幫產地工廠做品牌的工作室來說，可以拿來跟客戶討論：你現在在哪一階段、下一步該做什麼。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "daily_summary": "今天兩邊講的其實是同一件事：AI 讓「做出東西」變便宜，真正值錢的變成做之前的判斷。Product 這邊，NN/g 實驗證明先整理過的研究讓 AI 做出更好的設計；Brand 這邊，有人點出品牌概念最常死在多家 agency 的交接縫隙，小團隊從策略一路做到落地反而是優勢，對隅室這種規模的工作室是好消息。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": true,
-      "title": "First principles: What it takes to be a great product manager in the AI era | Sherif Mansour",
-      "url": "https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to",
-      "summary": "Atlassian 的 AI 與產品工藝負責人 Sherif Mansour 談 AI 時代的 PM：PM 的頭號工作是幫團隊建立「共享大腦」，並把 PM 分成藝術家、科學家、GM 三型。他也解釋為什麼 Atlassian 現在反而比以前更積極招 junior。"
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "Can AI Generate Good Designs from Raw User Data?",
-          "url": "https://www.nngroup.com/articles/raw-data-vs-synthesized-data/",
-          "source": "Nielsen Norman Group",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "NN/g 做了一個實驗：同樣的提示詞和設計系統，一組給 AI 約 100 則原始用戶留言，一組給研究員整理過的發現與建議，各產出 8 版設計（航班改票表單、多步驟結帳流程）再盲評。結果整理過的那組平均多達成 8.4 個百分點的評分項目，改票任務差距更到 11.4 點。例子很具體：原始留言裡有人抱怨里程，但吃原始資料的設計沒有一版提到「取消會不會影響里程」，吃整理版的每一版都有。作者的解釋是：用戶擅長描述問題、不擅長給解法，原始資料又雜又互相矛盾，整理的過程其實就是在替 AI 做取捨判斷。對工作室來說，這是很好的提案論據：研究整理不是可以被 AI 省掉的步驟，而是讓 AI 產出變好的關鍵輸入。"
-        },
-        {
-          "title": "Prototypes have always been the most effective specification—especially with AI",
-          "url": "https://uxdesign.cc/prototypes-have-always-been-the-most-effective-specification-10162107b2ee",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Patrick Neeman 主張：規格文件本來就是一種「成本產物」，因為以前開發貴、寫字便宜，所以先用文件買確定性；現在一個下午就能做出可點的原型，文件應該從「事前預測」變成「事後紀錄」。他引用 Fred Brooks 1986 年的觀點（客戶看到能跑的版本才知道自己要什麼），以及 UX Tools 調查：1,478 位設計師中 59.1% 半年內用 AI 自己做過工具。他也提醒，當誰都能做原型，研究就不能只是一個階段，要變成每週持續的節奏，並推薦用 RITE 方法邊測邊改。對接案團隊的啟發是：與其先交長篇需求文件，不如先拿原型讓客戶「做給你看」，很多爭論會直接消失。"
-        },
-        {
-          "title": "The attack of the giant AI design slop monster: a survivor's guide",
-          "url": "https://uxdesign.cc/the-attack-of-the-giant-ai-design-slop-monster-a-survivors-guide-55f5918f78f4",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "資深 UX 設計師 Tania Ostanina 把她在倫敦 HCI 研討會的演講寫成文章，描述 PM、工程師都開始 vibe coding 之後，設計師面對的「AI 爛設計」：PM 直接把 AI 生的介面拿給高層，工程師把 Figma 丟進 Claude Code 卻沒接設計系統，結果只有設計師看得出問題。她的解法分三層：先建立研究護欄（餵 AI 結構化研究報告而不是原始資料，剛好呼應 NN/g 的實驗）、再建立設計護欄（設計系統、Figma MCP、Code Connect 讓 AI 不亂造元件）、最後顧好資安與權限。態度上她建議別當完美主義者，要挑戰役打、讓 QA 又快又能回應。對工作室來說，「把設計系統和研究整理成 AI 看得懂的護欄」可以變成新的服務項目。"
-        }
-      ],
-      "buzz": "這幾天 Product 圈的共識越來越清楚：AI 讓做原型和介面的成本趨近於零，設計師的價值往前移到「整理研究、定義規則」。NN/g 用實驗證明整理過的研究讓 AI 做得更好，另外兩篇則在講原型取代規格文件、以及用設計系統當 AI 的護欄。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "The biggest risk to a brand idea is what happens between agencies",
-          "url": "https://www.designweek.co.uk/the-biggest-risk-to-a-brand-idea-is-what-happens-between-agencies/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "Velvet Badger 共同創辦人 Chris Joyce 用「笑話翻譯好幾手後就不好笑了」比喻品牌：策略、命名、識別、網站、產品各自外包，每家都做得很好，但成品就是不如最初的想法動人，因為流失的是「為什麼要這樣做」的理解，交接文件裝不下。他以自家案例說明：咖啡汽水 Rovello 從策略到包裝網站都由同一團隊圍繞「togetherness」做決定；金融科技 Texture 因為策略階段確立了「嚴謹」，才沒落入加密貨幣產業常見的發光網路視覺；運動投資平台 Keeps 則是品牌和產品策略同時開始，品牌能反過來質疑功能。他的結論是：AI 讓小團隊有能力跨更多領域，關鍵在於誰對概念負責到底。這篇幾乎是在替隅室這種小型、策略加設計一條龍的工作室說話，提案時可以直接借用這個論點。"
-        },
-        {
-          "title": "design/leader: Jen Yuan, Partner at View Source",
-          "url": "https://www.designweek.co.uk/design-leader-jen-yuan-partner-at-view-source/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "View Source 是一間約 25 人、橫跨紐約、巴黎、台北的品牌加數位加工程工作室，合夥人 Jen Yuan 談經營。他最羨慕的作品是 Little Plains 的 agentic brand system，因為它解決了老問題「品牌漂移」：識別一離開工作室就被各團隊各自詮釋、逐漸稀釋，AI 系統可以讓品牌交付後仍保持一致。談領導，他認為工作室長大後，自己的設計能力不再是重點，重點是「設計讓別人做出好作品的環境」，包括招募、規劃、資源分配。他也坦白最常失眠的是「我是不是太保守」：遇到很強的人想馬上找進來，但又擔心半年後案量撐不撐得住。對同樣在思考成長節奏的隅室，這篇很有共鳴。"
-        },
-        {
-          "title": "Wiedemann Lampe creates verbal-led identity for Haringey's 2027 Borough of Culture year",
-          "url": "https://www.designweek.co.uk/wiedemann-lampe-creates-verbal-led-identity-for-haringeys-2027-borough-of-culture-year/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "倫敦 Haringey 區要當 2027 年倫敦文化區，Wiedemann Lampe 做了策略和識別。值得看的是過程：他們做了工作坊、利害關係人訪談、公開諮詢和青年議會座談，發現「叛逆」這個在地精神對不同社區意義完全不同，於是不把它當成單一態度，而是重新定義成「包容、放大在地創意的力量」。識別核心是語言系統：以「Proudly Haringey」為主軸，可以替換成 boldly、wildly、kindly、quietly 等詞，也能套上地名或場館名。視覺用 6 套字體混搭、成對的高對比配色，攝影則依五個主題指導。這是「用文字當識別主體」的好範例，適合需要讓很多單位共用、又要各自有個性的地方品牌或社區型案子參考。"
-        }
-      ],
-      "buzz": "Brand 圈這幾天在聊品牌交付之後的事：概念怎麼在多家 agency 交接中不被稀釋、識別怎麼避免「品牌漂移」。另一個方向是語言系統變成識別主角，一句可替換的主張就能讓很多單位共用同一個品牌。"
-    },
-    "highlights": {
-      "summary": [
-        "真正值錢的變成做之前的判斷",
-        "先整理過的研究讓 AI 做出更好的設計",
-        "品牌概念最常死在多家 agency 的交接縫隙"
-      ],
-      "product": [
-        "設計師的價值往前移到「整理研究、定義規則」",
-        "原型取代規格文件"
-      ],
-      "brand": [
-        "概念怎麼在多家 agency 交接中不被稀釋",
-        "語言系統變成識別主角"
-      ]
-    },
-    "brand_cases": [
-      {
-        "title": "｢商品数を3分の1に減らした｣銀座伊東屋のその後 ｢楽しめる文房具屋｣のためにやってきたこと",
-        "title_zh": "「把商品數砍到三分之一」的銀座伊東屋後來怎麼了：為了做出「逛起來開心的文具店」所做的事",
-        "url": "https://toyokeizai.net/articles/-/773966",
-        "source": "東洋経済オンライン（川島蓉子）",
-        "lang": "日文",
-        "published": "2024-07",
-        "category": "盤點整理",
-        "brand_name": "銀座 伊東屋（1904 年創業的東京銀座文具老店）",
-        "consultant": "伊藤明（伊東屋社長，第四代，主導內部改革）",
-        "partial": true,
-        "cover_image": "https://tk.ismcdn.jp/mwimgs/9/f/1200xm/img_9f7214439eb9016fea0caddb8790514f823688.jpg",
-        "story": {
-          "problem": "伊藤明 1992 年進公司時，銀座店塞滿商品、客人很多，卻感受不到「逛起來的興奮感」。員工多半是「被交代才做」的心態，很難靠這樣的組織開創未來。同時，「東西越多越好」已經不再等於豐富，靠新品微小差異輪轉的大量生產模式也跟時代脫節。",
-          "approach": "改革從銀座本店改建開始。他先花約 2 年訪談員工、客人和往來廠商，反覆討論「伊東屋是什麼」，整理成一本叫『伊東屋らしさ』（伊東屋的樣子）的小冊子，裡面寫好使命、價值和願景。接著用這份冊子決定新店的樓層構成和內容，最大膽的一步是把約 15 萬件店頭庫存砍到大約三分之一。篩選標準是「能不能長久用下去」，同時加強原創商品，並在一樓設飲料吧讓客人邊喝邊逛。",
-          "result": "2015 年改建完成的銀座本店是地下 1 樓到地上 12 樓的細長大樓，每層不大但很舒服，成了品牌的實體象徵。『伊東屋らしさ』在 2024 年秋天推出改訂版，主軸不變、只修細節。",
-          "takeaway": "砍品項之前要先有「篩選標準」，而標準來自一份大家共同訪談、討論出來的品牌文件，不是老闆或顧問的個人品味。品牌手冊改版時「主軸不動、只磨細節」，可以避免員工每次都要重新適應，這點隅室在做品牌手冊和後續維運時可以直接提醒客戶。"
-        },
-        "guide": [
-          {
-            "heading": "前言：120 年老店的大膽改革（付費段落，只讀到導言）",
-            "body": "這篇是時尚與品牌記者川島蓉子的連載「日本企業的強項：『〇〇らしさ』是什麼？」其中一篇，主角是銀座文具老店伊東屋。第一頁是會員限定，公開的只有東洋經済的導言：伊東屋在 120 年歷史的節點上重新追問「伊東屋らしさ」，用精選的商品和舒服的空間提出新價值。以下導讀根據第 2 到 4 頁的公開內容。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "創業精神：把世界上好的文具介紹給大家",
-            "body": "伊東屋 1904 年由初代伊藤勝太郎在銀座三丁目創立，賣的是「和漢洋文房具」，也就是日本、亞洲和歐美的文具都有，初衷是把世界上優秀的文具介紹給更多人。現任社長伊藤明是他的曾孫，形容曾祖父好奇心強、行動力也強，總能從眼前的事物看到新的可能，他認為這股精神一直延續到今天。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "現況診斷：店裡很熱鬧，卻不讓人興奮",
-            "body": "伊藤明在日本讀完大學後，到美國 Art Center College of Design 念工業設計，1992 年進伊東屋。他看到的是商品多到快滿出來、客人也很多的店，可是逛起來沒有那種讓人雀躍的樂趣。員工大多是「照指示做事」的態度，他覺得靠這樣很難開創未來。值得注意的是，這不是業績崩盤的危機，而是「看起來還不錯」的狀態下，經營者自己察覺到品牌失去了靈魂。",
-            "quote_ja": "当時の店は、商品があふれんばかりに詰め込まれていて、お客さまで賑わっているのですが、ワクワクする楽しさが感じられなかったのです",
-            "quote_zh": "當時的店塞滿了商品，客人也很多，卻感受不到那種讓人雀躍的樂趣。"
-          },
-          {
-            "heading": "定義方向：花 2 年訪談，寫成『伊東屋らしさ』",
-            "body": "轉機是銀座本店的改建。他們針對「伊東屋是什麼」這個問題，花了大約 2 年訪談員工、客人和往來廠商，反覆討論後整理成一本名為『伊東屋らしさ』的冊子，內容包含使命、價值和願景。新店的樓層構成和內容，全部依照這份冊子來決定。核心想法是：銀座這個地點的價值，在於讓人在店裡度過的時間和空間有意義、很舒服。在「東西多就是豐富」已經不成立的時代，店面、選品、接待方式都要追求屬於下一個時代的「伊東屋的樣子」。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "盤點整理：15 萬件庫存砍到三分之一",
-            "body": "最驚人的決定，是把原本約 15 萬件的店頭庫存減少到大約三分之一。篩選的重要標準之一是「能不能一直用下去」。伊藤明認為，用大量生產、大量消費的方式不斷推出只有細微差異的新品，已經跟時代脫節；他想傳達的是「把喜歡、有品味的東西長久珍惜地用」的價值觀，壞了也想修好繼續用。他把這種商品形容為「串連時代的東西」，而不是「隨時代改變的東西」。",
-            "quote_ja": "時代で変わっていくものでなく、時代をつないでいくものという価値観を重視したのです",
-            "quote_zh": "我們重視的不是隨時代改變的東西，而是能串連時代的東西。"
-          },
-          {
-            "heading": "理念落地：12 層樓的店、原創商品與飲料吧",
-            "body": "2015 年改建後的伊東屋，是從地下 1 樓到地上 12 樓的細長建築。每層樓不大，卻有種從容的舒適感：窗外進來的光、內裝材質的溫度、陳列架的精密配置，加上選品和展示方式，都是從「人在店裡怎麼度過時間」出發。店員和客人的互動也看得出「以人為中心」的經營。原創商品也變多了，從筆類到手帳、月曆、皮件都有，簡單有質感又帶點明亮愉快的設計感。一樓還有原創飲料吧，客人可以拿著飲料逛整間店。作者認為，有一個能象徵品牌的實體場所，對客人和員工都很有用。",
-            "quote_ja": "",
-            "quote_zh": "",
-            "image": {
-              "url": "https://tk.ismcdn.jp/mwimgs/6/f/520m/img_6fe64e4d89dbb8dcb413538cc0183603913920.jpg",
-              "caption": "伊東屋的原創商品：橘色皮革筆袋和兩支自販自售的自動筆"
-            }
-          },
-          {
-            "heading": "長期成果：使命、手冊改版與「Maison」目標",
-            "body": "伊東屋的使命是「讓創意的時刻更美、更舒服」。伊藤明說，他們想支援的不只是建築師、設計師這類職業，而是所有樂在工作、每天下點工夫的人。『伊東屋らしさ』這本冊子在 2024 年秋天（文章發表當時）要出改訂版，但主軸不變，只修細節。作者特別指出，很多品牌手冊一改版就整個翻新，讓員工無所適從；像伊東屋這樣不動主軸、慢慢打磨，才是鍛鍊品牌的好方法。伊藤明的長期目標是像巴黎那些「Maison」（老字號精品）一樣，從企劃、製造到販售一條龍。作者總結：為眼前的客人做東西、選東西，客人愛用之後累積信任，品牌價值就是這樣一點一滴養出來的。",
-            "quote_ja": "",
-            "quote_zh": ""
           }
         ]
       }
