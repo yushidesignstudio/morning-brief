@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-25",
+    "daily_summary": "聖誕節這期 Product 圈在做年末盤點：有人回頭問「夠好了」到底是誰說了算，有人整理出今年 AI 讓設計師重新定義工作的三條線。Brand 圈幾乎全面休刊，今天的品牌案例改看 Base Design 怎麼幫 Visa 改版：不動舊資產，只幫老品牌加上新的使用方式，對接老客戶改版很有參考價值。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": true,
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "summary": "Microsoft Copilot 執行副總裁 Jacob Andreou 談團隊怎麼把口碑不佳的 Copilot 救回來。核心論點是：工作場景裡，模型再聰明也不夠，真正改變使用率的是 AI 拿不拿得到你的工作脈絡，以及產品形態有沒有跟上。他也談了為什麼把 Office 放進 Copilot、怎麼讓非工程師用 Copilot Code 做出東西，以及「好的 AI 同事」該怎麼設計。（本集是 Claire Vo 主持的 How I AI 系列，這裡依公開節目介紹整理）"
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "Good enough for whom?",
+          "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者 Giorgio Schirò 從自己 DIY 換窗台時抹花牆面、決定「之後再補漆」的小事，談設計團隊常說的「good enough」。他引用 Herbert Simon 的 satisficing 概念：先設一個標準，達到就停，前提是這個標準真的存在；但多數團隊說的「夠好」，其實只是「塞得進我們的時間和人力」。他把結果分成兩種：有意識地決定哪些留到下一版的務實，和根本沒問過能不能更好的自滿；完美主義則是一直改，卻從沒定義過要達到什麼。他還提到 IKEA 效應：我們花的工夫越多越覺得作品完成了，但使用者看不到那些時數，只拿它和原本的做法比。對工作室的啟發：跟客戶談範圍時，先畫出理想版本的樣子（作者引用 Lea Verou 的 Hovercar 框架），再講這一版刻意不做什麼、為什麼可以等，「夠好」才不會變成偷工的藉口。"
+        },
+        {
+          "title": "The year AI made us rethink what designers actually do",
+          "url": "https://uxdesign.cc/design-wrapped-2026-the-year-ai-made-us-rethink-what-designers-actually-do-90dae56edefe",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "前 Microsoft Windows 11 設計師 Tejj 寫的 2026 設計年度回顧，挑出幾個真正改變工作的轉變。第一是生成式介面：他用「在外送 App 幫六個朋友點餐」的情境說明，介面可以依當下需求臨時生成、用完即丟，Google 也在 11 月推出 A2UI 1.0 協定，設計師的工作變成決定規則，例如怎麼解讀需求、怎麼排序、超出預算怎麼辦、哪些元素無論如何都要保持一致。第二是畫布變成可以直接玩的原型，他以自己做過的 Windows 拖放分享匣為例：出現太早會干擾、太晚又沒人發現，這類時機與手感只有做出能操作的原型才測得出來。他建議設計師回頭挑作品集裡最不確定的那個互動，實際做出來找人試用。"
+        }
+      ],
+      "buzz": "年底的 Product 圈從工具討論退一步，回頭檢視設計師的判斷標準：「夠好」不能只用自己的時間和團隊限制來衡量，要拿使用者原本的做法來比。另一條線是 AI 產品的重心從模型轉向情境，大家開始承認「懂脈絡比更聰明重要」，生成式介面也讓設計師的工作變成設計規則與條件。"
+    },
+    "brand": {
+      "articles": [],
+      "buzz": "這兩天 Brand 圈幾乎全面放年假，Brand New 停在 12/18，Design Week 和 DIELINE 只剩年度回顧與榜單，沒有夠好的新文章，今天這區先空著。"
+    },
+    "highlights": {
+      "summary": [
+        "「夠好了」到底是誰說了算",
+        "不動舊資產，只幫老品牌加上新的使用方式"
+      ],
+      "product": [
+        "要拿使用者原本的做法來比",
+        "懂脈絡比更聰明重要",
+        "設計規則與條件"
+      ],
+      "brand": []
+    },
+    "brand_cases": [
+      {
+        "title": "To V or not to V? Base Design refreshes Visa’s global identity with new symbol and typeface",
+        "title_zh": "要不要單用一個 V？Base Design 以新符號與專屬字體翻新 Visa 全球識別",
+        "url": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
+        "source": "It's Nice That（Rob Alderson）",
+        "lang": "英文",
+        "published": "2026-11",
+        "category": "策略抉擇",
+        "brand_name": "Visa（全球支付網路，1958 年以 BankAmericard 起家）",
+        "consultant": "Min Lew（Base Design 管理合夥人暨執行創意總監）",
+        "partial": false,
+        "cover_image": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1440",
+        "story": {
+          "problem": "Visa 一年處理 3,220 億筆交易、遍布 1.5 億個商家，沒有人不認得它。問題反而出在太熟悉：品牌出現在收銀台、卡片這些角落，久了就變成背景，年輕一代對它沒有感情，而且同一套識別要同時應付一般消費者、企業客戶和高端卡，彈性不夠。",
+          "approach": "Base Design 把題目定義成「不是讓人認得，而是讓人覺得跟自己有關」。第一個決定是不碰舊資產：字標、藍黃配色都不改，只加新顏色。在這個前提下新增三個元素：從字標裡的 V 抽出來的獨立 V 符號（主要給 App 圖示和動態用）、和 Displaay 字體公司合作的專屬字體 Visa Sans、以舊 logo 橫條演變來的「progress bar」版面系統。大部分的工夫花在制定規則：什麼場合要正式、什麼場合可以輕鬆。",
+          "result": "整個專案做了將近兩年，產出新符號、支援 115 種語言的六字重字體、一套能依受眾變化的版面系統，還有付款成功時的提示音「the ding」。",
+          "takeaway": "接老品牌改版時，可以先問客戶「哪些資產絕對不能動」，再把新東西定位成「新增的用法」而不是「取代」，客戶比較放得下心。另外，與其做一次性的潮流配色，不如交付一套「什麼場合用哪種表現」的規則，這才是品牌長期能自己用下去的東西。"
+        },
+        "guide": [
+          {
+            "heading": "題目不是被認得，而是被在乎",
+            "body": "文章先用數字說明 Visa 有多大：1.5 億個商家、每年 3,220 億筆交易、金額 16 兆美元。它出現在最小的地方（收銀台、信用卡），也出現在世界盃這種最大的舞台。Base Design 接下全球識別翻新時，目標是讓品牌更現代、更有活力，同時不能動搖它「值得信任」的地位。Min Lew 一開始就把問題重新定義：對 Visa 這種品牌，挑戰不是知名度，而是關聯感，而關聯感沒有固定的長相，會隨著受眾和他們的價值觀改變。",
+            "quote_ja": "The challenge for a brand like Visa isn’t recognition, it’s relevance.",
+            "quote_zh": "像 Visa 這樣的品牌，挑戰不在於被認出來，而在於跟人有沒有關係。"
+          },
+          {
+            "heading": "先決定什麼不動",
+            "body": "Visa 1958 年以 BankAmericard 起家，1976 年改名，累積了幾十年的視覺遺產。這次改版最關鍵的策略決定是：字標和招牌的藍、黃都不改，只在色盤裡加入新顏色。Base 和 Visa 團隊全程一起工作，在新點子和既有品牌資產之間找平衡。改版要解決三件事：讓人重新注意到 Visa、讓年輕世代對它產生好感，以及讓品牌能彈性橫跨消費者、B2B 和高端服務。"
+          },
+          {
+            "heading": "像一個衣櫃：同一個人，不同場合不同穿法",
+            "body": "Min Lew 用衣櫃比喻這套系統：衣櫃裡有很多選擇，可以依場合挑對的那件，卻不會失去自己的樣子，有時要穿正式，有時可以穿輕鬆。所以專案很大一部分是在建立「判斷什麼時候需要什麼」的邏輯。至於怎麼吸引年輕人，團隊一直在討論做法，結論是建立長期的品牌表現，而不是把當季流行色貼滿所有東西，品牌絕不能看起來用力過猛。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/09_PRESS_Visa_STATIC_ALT.png",
+              "caption": "新識別的應用總覽：人物照片搭配藍色字標與橫條「progress bar」，同一套系統在不同版面裡有不同表情"
+            }
+          },
+          {
+            "heading": "V 符號：不是取代，是新增一種用法",
+            "body": "三個新元素中最顯眼的是獨立 V 符號，它沿用字標裡 V 的翼尖造型，定位成「現代、好認的簡寫」。有些卡片會用到，但主要是給 App 圖示、數位介面和動態使用。它是用來補充、不是取代原本的字標。Min Lew 的說法是：大家本來就認得那個 V，偶爾讓它單獨出場，反而能擴展整組 logo 的可能性。",
+            "quote_ja": "We’re not changing anything, we’re just adding a behaviour.",
+            "quote_zh": "我們什麼都沒改，只是多加了一種用法。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/01_PRESS_Visa.png?class=w1440",
+              "caption": "在車站閘門感應付款時，手機畫面上只出現單獨的 V 符號"
+            }
+          },
+          {
+            "heading": "Visa Sans：字體不是活動，要經得起很多年",
+            "body": "專屬字體 Visa Sans 同樣從字標取材：窄長的比例，以及 logo 的 12 度傾斜角，影響了部分字母的造型。設計師刻意把字體裡 V 的翼尖拿掉，把這個特別的細節留給 logo 和 V 符號。字體有六種字重、各含正體與斜體，支援 115 種語言，團隊特別花心思在貨幣符號上，因為那是金融溝通的核心。Min Lew 強調字體不像行銷活動，不該每兩年換一次，所以首先要好用。",
+            "quote_ja": "It needed to be quintessentially Visa, but a typeface is not a campaign.",
+            "quote_zh": "它必須一看就是 Visa，但字體不是一檔行銷活動。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/06_PRESS_Visa.png?class=w1440",
+              "caption": "Visa Sans 字體樣張：完整字母、數字、貨幣與符號，全部以 Visa 藍呈現"
+            }
+          },
+          {
+            "heading": "progress bar 版面系統與提示音",
+            "body": "第三個元素是從舊 logo 橫條演變來的橫向圖形，叫做「progress bar」，是整套版面系統的基礎。它可以裝進不同組合的顏色、文案、字標和 V 符號，而且依受眾改變表現：高端產品用比較精緻的細線，B2B 場合用透明的橫條。動態時它一律由左往右出現，就像 logo 一個字母一個字母浮現。整個專案歷時將近兩年，Base Design 還做了付款成功時的提示音「the ding」，把識別延伸到聲音。"
+          },
+          {
+            "heading": "面對大品牌的心態：嚴肅，但不保守",
+            "body": "最後 Min Lew 坦白，替這麼多人天天接觸的品牌做設計，既興奮又有點可怕，所以必須非常認真。她的原則是：不改核心 DNA，但也不要只求安全，要推客戶、也推自己，在框架裡找出能讓品牌變得有趣的空間。這段對接老品牌案子的顧問很實用：嚴守資產不等於什麼都不做，而是把創意放在「新增的部分」和「使用規則」上。",
+            "quote_ja": "We don’t want to change the core DNA, but we don’t want to play it safe either.",
+            "quote_zh": "我們不想改變核心 DNA，但也不想只求安全。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "daily_summary": "這兩天 Product 圈在問同一件事：設計師的價值到底在哪。有人說 AI 只是揭穿了設計師自己養出來的弱點，有人主張讓使用者能為 AI 建議負責，還有人提醒原型的媒材決定了你想得到什麼。Brand 圈進入年末休刊，今天的品牌案例是一個小品牌從命名到包裝的完整做法，很適合隅室這種規模的團隊參考。",
     "jenny_wen": {
@@ -1464,185 +1588,5 @@
       ]
     },
     "brand_cases": []
-  },
-  {
-    "date": "2026-11-27",
-    "daily_summary": "這兩天兩邊都在問同一件事：設計師的價值到底在「執行」還是「判斷」。Product 這邊有人主張別再幫產品做「未來防護」，改成可逆的小賭注；也有人提議把「質疑 brief」變成收費的調查階段。Brand 這邊最實用的是一篇設計侵權指南，提醒工作室接到「做得像某某」的 brief 時要先留書面紀錄；Visa 和 Caixa 兩個金融品牌則示範了保住舊資產、只加新語彙的翻新方式。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "\"How did young designers become so convinced of their own powerlessness?\"",
-          "url": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion/",
-          "source": "Dezeen（Céline Semaan 專欄）",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "Slow Factory 創辦人 Céline Semaan 在紐約 SVA 教課時發現，學生最在意的是保住工作，覺得自己根本改變不了什麼。她認為問題出在設計教育只教「怎麼執行 brief」，沒教「怎麼參與做決定」，而在 AI 能飛快照指令產出的時代，這正是設計師最容易被取代的地方。她舉了一個例子：市政府委託做降溫避難所，設計團隊調查後發現選址離最需要的長者太遠、改用現有社區中心更便宜，這時除了照做或拒接，還有第三條路，就是拿證據在同樣預算內提出替代方案。對工作室最實用的是她的結構性建議：與其靠設計師個人勇氣，不如在合約裡先談好一個「付費的調查階段」，要求客戶在定案前看過證據和替代方案，讓「質疑 brief」成為一項正式、有收費的專業服務。"
-        },
-        {
-          "title": "Future-proofing is dead and AI killed it",
-          "url": "https://uxdesign.cc/future-proofing-is-dead-and-ai-killed-it-23368ce3cc02",
-          "source": "UX Collective（Dan Maccarone）",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "作者用法國的馬其諾防線開場：全世界最堅固的牆完全照設計運作，德軍卻直接繞過去。他認為做產品時追求「未來防護」也是同樣的錯，因為現在有三個目標同時在動：技術（Martec 定律：技術指數成長、組織只能緩慢跟上）、使用者（用生成式 AI 研究購物的比例一年內從 41% 跳到 58%）、以及公司自己的組織結構（角色分工本身就是預算和職稱的依據，很難刪）。他的解方是借用 Bezos 的「單向門／雙向門」：大部分決策其實可以撤回，就別用不可逆的重型流程處理；再加上 Taleb 的反脆弱與 David Hoang「把工作當花園而不是工廠」的比喻。對設計師個人的結論是：別囤積單一技能，真正不會過期的是判斷什麼值得做。"
-        },
-        {
-          "title": "Machines are trying to get gut feelings while you're telling me to ignore mine",
-          "url": "https://uxdesign.cc/machines-are-trying-to-get-gut-feelings-while-youre-telling-me-to-ignore-mine-17095e56f22d",
-          "source": "UX Collective（Nicole Alexandra Michaelis）",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "斯德哥爾摩的設計總監 Nicole Michaelis 談「直覺」這件被當成次等知識的能力。她整理研究指出，直覺是從經驗累積的模式辨識，是可以練的技能；而 AI 正透過人類回饋訓練、世界模型等方式學「直覺」，但越來越多是機器向機器學，容易走向 Nature 期刊說的「模型崩潰」，最後只剩平均值的平均值。另一個迴圈發生在人身上：我們跟機器對話越多，練習讀懂真人的機會越少。她的建議很直接：主管要把「我覺得這不對勁」當成資料追問背後原因，而不是因為儀表板看起來正常就否決。對設計團隊來說，這篇提醒的是：品味和直覺需要被保護、被練習，不會自己留下來。"
-        }
-      ],
-      "buzz": "Product 圈這兩天的長文都在重新定義設計師的位置：AI 把執行變便宜之後，剩下的價值是判斷力、直覺，以及敢不敢挑戰 brief 本身。比較有意思的是討論開始從「個人要有勇氣」轉到「結構要怎麼改」，例如把前期調查寫進合約、讓決策可以撤回。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "Inspiration or infringement? BYD, the Defender and the lessons for product designers",
-          "url": "https://www.designweek.co.uk/inspiration-or-infringement-byd-the-defender-and-the-lessons-for-product-designers/",
-          "source": "Design Week（Ben Prangell，Asenda Law）",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "荷蘭法院 11 月 20 日禁止比亞迪的 Ti7 在歐盟販售，因為它太像 Land Rover Defender。智財律師 Ben Prangell 拆解判決：「方盒子」這種類型沒人擁有，但圓潤的肩線、後柱面板、輪拱切角和整體比例這幾個招牌特徵被判幾乎相同，比亞迪改了車燈、水箱罩、保險桿都沒用；而 JLR 早在發表前 17 個月就註冊了設計，所以根本不用證明對方有抄。對工作室最有用的是第五個陷阱「客戶要求的」：客戶丟一張競品說「做類似這樣」，出事時客戶通常會回頭引用合約裡的原創保證條款，帳單最後落到工作室頭上。建議做法：brief 和參考圖都留書面紀錄、客戶硬要仿時用 email 表態、保證條款只限於自己能控制的部分，並確認專業責任險有沒有涵蓋智財糾紛。"
-        },
-        {
-          "title": "Visa global brand refresh by Base Design spotlights progress",
-          "url": "https://www.creativereview.co.uk/visa-global-brand-refresh-base-design/",
-          "source": "Creative Review（Dezeen、It's Nice That 也有報導）",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Visa 2021 年後第一次大改版，由 Base Design 操刀，但字標完全沒動。他們把 Visa 字標裡帶招牌「翼尖」的 V 單獨切出來當成精簡符號，用在卡面和數位場景；再加一條右端被裁切的色塊作為主視覺裝置，象徵「往前拉」的動勢，並與 Displaay 字體工作室合作從字標延伸出 Visa Sans。最值得學的是分層：核心識別處理日常、延伸版說故事、「拉伸」版用在大型活動，所以社群可以很活潑、對銀行夥伴可以很收斂。他們也點出 Visa 在人們生活中常常只出現一瞬間（感應付款、結帳），所以系統是為這些極短的接觸點設計的。三家媒體同時報導，算是這週品牌圈的焦點。"
-        },
-        {
-          "title": "Brazilian bank Caixa unveils first redesign in 30 years",
-          "url": "https://www.creativereview.co.uk/caixa-bank-redesign-tatil-design/",
-          "source": "Creative Review",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "巴西第四大銀行 Caixa 165 週年，由 Tátil Design 做近 30 年來第一次改版，目標是吸引年輕的數位族群，又不能流失老客戶。Tátil 刻意不模仿數位銀行的美學，而是回頭挖品牌根源，發現 Caixa 一直同時擁抱別人眼中矛盾的東西：社會與商業、需要與想要、個人與集體。於是招牌 X 被重新詮釋成兩股力量交會：藍線代表穩定，橘線代表多元；字標裡兩個 a 改成小寫，增加人味。他們還翻了 Caixa 博物館的館藏，發現銀行過去常委託巴西藝術家創作，於是把這個傳統找回來，建立全國藝術家資料庫來畫新插畫。對工作室的啟發是：客戶的歷史檔案常常藏著現成的品牌語彙。"
-        },
-        {
-          "title": "How Without brought boutique hospitality to a £1bn corporate monolith",
-          "url": "https://www.designweek.co.uk/how-without-brought-boutique-hospitality-to-a-1bn-corporate-monolith/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "倫敦西敏一棟 10 億英鎊的辦公開發案 105 Victoria Street，開發商 BGO 沒找傳統不動產行銷公司，而是找了專做旅宿和高端健身俱樂部的品牌公司 Without。他們的判斷是：疫情後的辦公室必須「值得人通勤過來」，所以重點不是講規模，而是講待在裡面的感覺。整個品牌用「會員制」當組織概念，借用私人俱樂部的做法，讓識別延伸到服務、語言和空間；基地前身是陸海軍合作社，於是在制服裡放進卡其色呼應歷史。字標把「105」藏在 Victoria Street 字樣裡，低調到要細看才發現，像精品旅館那樣不在每個接觸點放大 logo。這是「跨產業借語言」的好例子。"
-        }
-      ],
-      "buzz": "Brand 圈這兩天兩個大型金融品牌同時翻新，做法都是不動招牌資產、只加一層新的表現語彙，延續最近「微調而非大改」的風氣。另一條線是空間與實體體驗：辦公大樓借用會員俱樂部的語言，品牌快閃店改成融入既有的市場和社區。最值得工作室收藏的則是一篇設計侵權實務文，講清楚參考和抄襲的界線在哪。"
-    },
-    "highlights": {
-      "summary": [
-        "改成可逆的小賭注",
-        "把「質疑 brief」變成收費的調查階段",
-        "保住舊資產、只加新語彙"
-      ],
-      "product": [
-        "剩下的價值是判斷力、直覺",
-        "把前期調查寫進合約"
-      ],
-      "brand": [
-        "不動招牌資產、只加一層新的表現語彙",
-        "參考和抄襲的界線在哪"
-      ]
-    },
-    "brand_cases": [
-      {
-        "title": "覚悟決めて売る! 老舗石けんメーカーがこだわる“クリーン”なモノづくり",
-        "title_zh": "下定決心自己賣！百年石鹼廠堅持的「乾淨」製造",
-        "url": "https://monoist.itmedia.co.jp/mn/articles/2409/19/news004.html",
-        "source": "MONOist（ITmedia，長島清香）",
-        "lang": "日文",
-        "published": "2024-09",
-        "category": "策略抉擇",
-        "brand_name": "木村石鹸（大阪八尾的百年石鹼廠，SOMALI、12/JU-NI）",
-        "consultant": "木村祥一郎（第四代社長，自家操刀）",
-        "partial": false,
-        "cover_image": "https://image.itmedia.co.jp/mn/articles/2409/19/cover_news004.jpg",
-        "story": {
-          "problem": "木村石鹸是 1924 年創業的大阪老牌石鹼廠，長年幫別人代工（OEM）浴廁、廚房和衣物清潔劑。木村祥一郎 2013 年回家族企業時，營收已經連續 7、8 年持平，而且約 70% 營收只靠 2 家代工客戶。通縮時期客戶要求價格不漲、性能還要升級，原料又一直漲，利潤率越來越差。",
-          "approach": "木村先回頭檢討一個失敗案例：一款價格偏高但對手部溫和的石鹼系廚房清潔劑，品質有自信，透過代工上架卻完全賣不動。他的結論是問題不在產品，而在「賣」：公司從企劃到研發全包，偏偏最後一哩沒有下定決心自己做。於是 2015 年成立自有品牌、自己開拓通路，當年那款賣不動的清潔劑就成了第一個品牌 SOMALI 的主力商品。之後再讓研發人員自己企劃、專攻頭髮困擾的 12/JU-NI，先用 Makuake 群眾募資試水溫。",
-          "result": "自有品牌不但沒有吃掉代工生意，反而讓代工營收一起成長：代工客戶從 2 家分散到 10 多家，自有品牌和代工各佔約 40% 營收，以利潤計算自有品牌已經是主業。年輕人也開始來應徵，連續 7 年招募應屆畢業生。",
-          "takeaway": "給代工型客戶提案時，可以把自有品牌定位成「技術的展示櫥窗」，而不是跟代工對立的新事業，這能大幅降低老闆的心理門檻。另外，客戶倉庫裡「品質好卻賣不動」的商品，常常是最適合拿來當新品牌第一號商品的素材。"
-        },
-        "guide": [
-          {
-            "heading": "一家做了幾十年代工的百年石鹼廠",
-            "body": "木村石鹸位在大阪八尾，大正 13 年（1924 年）創業，2024 年剛滿 100 週年。創業時做的是化妝皂、固體洗衣皂和洗衣粉，戰後轉進家用市場，做浴室、廁所、廚房專用的清潔劑，之後很長一段時間以 OEM 代工為主業。文章一開頭就點出這篇想講的角度：一般說代工廠做自有品牌，劇本都是「為了利潤率脫離代工、代工比重慢慢縮小」，但木村石鹸是兩邊共存、互相拉抬的例子。",
-            "quote_ja": "",
-            "quote_zh": "",
-            "image": {
-              "url": "https://image.itmedia.co.jp/mn/articles/2409/19/tiketani_makuake2409_fig04_w590.jpg",
-              "caption": "木村石鹸為 100 週年新開發的固體皂「木村石鹸の木村石鹸」"
-            }
-          },
-          {
-            "heading": "兩個理由：利潤率崩壞，和「好東西不一定賣得掉」",
-            "body": "木村祥一郎原本在 IT 新創做商品開發和行銷，2013 年回到家族企業，2016 年接任第四代社長。他說決定做自有品牌有兩個理由。第一是利潤率：回來前 7、8 年營收幾乎持平，約 70% 營收集中在 2 家代工客戶。通縮時期很難漲價，客戶卻要求每次都要有新功能、新效果，價格往下、性能往上，原料費又一路漲，只能硬吞。第二個理由更關鍵：他們曾經透過代工推出一款價格稍高、但對手部溫和的石鹼系廚房清潔劑，是自信之作，結果完全賣不動。木村反覆想原因，既然品質沒問題，那就是賣法和通路出了問題。",
-            "quote_ja": "自社で企画から開発まで全部担当していながら、最後の「売る」という部分を覚悟を決めてやっていなかったがゆえに、低利益率に苦しんでいたのです。",
-            "quote_zh": "明明從企劃到研發全都自己來，卻沒有下定決心把最後「賣」這一段也扛起來，所以才一直被低利潤率折磨。"
-          },
-          {
-            "heading": "賣不動的商品，變成第一個品牌的主力",
-            "body": "結論是自己開拓通路、用自有品牌把營收做起來。2015 年他們成立第一個自有品牌 SOMALI（そまり），而當年那款透過代工賣不掉的廚房清潔劑，現在就是 SOMALI 的廚房用洗劑。同一個產品，換了一個願意好好說明它價值的品牌和通路，命運就不一樣了。這段對顧問很有啟發：診斷客戶時，「品質好但賣不好」的商品不是失敗品，常常是新品牌最好的起點。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "意外的結果：代工生意反而變好了",
-            "body": "木村原本預期，既然是因為代工利潤差才做自有品牌，代工應該會慢慢縮小。沒想到隨著自有品牌成長，代工營收也跟著上升。他推測是自有品牌讓公司的技術「被看見」，詢問變多了。過去的代工比較像下游承包，照客戶通路的價格帶做商品；現在則常有客戶是先了解木村石鹸，再來說「一起做新商品吧」。原本依賴 2 家的代工，也分散到 10 多家，經營穩定多了。",
-            "quote_ja": "一番驚いたのは、OEM事業の売り上げが伸びたことです。",
-            "quote_zh": "最讓我驚訝的，是代工事業的營收居然成長了。"
-          },
-          {
-            "heading": "12/JU-NI：讓研發人員自己做品牌",
-            "body": "後來的護髮品牌 12/JU-NI（ジューニ）是公司研發人員親自企劃、專門解決頭髮困擾的品牌。在 Makuake 群眾募資時原本只打算做預購，因為反應熱烈才決定正式上市，現在已是自有品牌裡營收最大的一支。自有品牌和代工的營收比例各約 40%，而且自有品牌利潤率高出許多，以利潤來看，公司主業已經從代工轉向自有品牌。",
-            "quote_ja": "",
-            "quote_zh": "",
-            "image": {
-              "url": "https://image.itmedia.co.jp/mn/articles/2409/19/tiketani_makuake2409_fig02_w590.jpg",
-              "caption": "研發人員企劃的護髮品牌 12/JU-NI 商品"
-            }
-          },
-          {
-            "heading": "看得見的商品，帶來年輕人",
-            "body": "自有品牌的另一個效果是招募。木村說，做幕後代工時，外人看不懂公司在做什麼，只覺得是一間普通的町工廠；現在員工企劃的商品出現在自己的生活裡，形象一下子具體起來。公司已經連續 7 年招募應屆畢業生。這點很適合放進給中小企業的品牌提案裡：品牌不只對消費者有用，也是徵才工具。",
-            "quote_ja": "裏方だとどうしても、何をやっているかよく分からない、ただの町工場にしか見えないのが、",
-            "quote_zh": "做幕後的時候，外人總是看不懂我們在做什麼，看起來就只是一間普通的町工廠。"
-          },
-          {
-            "heading": "名叫「石鹸」卻沒有固體皂：100 週年的補課",
-            "body": "有趣的是，公司叫木村石鹸，產品線裡卻一直沒有固體皂。對他們來說石鹼是粉狀或液體，但一般人想到石鹼就是方塊或圓形的肥皂。為了補上這個落差，他們在 100 週年推出「木村石鹸の木村石鹸」，堅持不靠添加各種成分，只用油脂配方做出特色：以橄欖油和乳油木果脂混合、加椰子油幫助起泡，並捨棄平常的釜焚製法，改用不加熱、靠反應熱慢慢硬化的「枠練りコールド製法」來保留油脂特性。這段可以看成「理念落地」：用一個商品把公司名稱和品牌承諾對齊。",
-            "quote_ja": "",
-            "quote_zh": "",
-            "image": {
-              "url": "https://image.itmedia.co.jp/mn/articles/2409/19/tiketani_makuake2409_fig03_w590.jpg",
-              "caption": "「木村石鹸の木村石鹸」固體皂的成品與包裝"
-            }
-          },
-          {
-            "heading": "下一步：不是無限擴張品牌，而是更好的代工",
-            "body": "談到未來，木村反而說不打算一直擴大自有品牌，而是想多做「像合作夥伴一樣、一起做才有意義」的代工，包括進入自己沒有知識的特定產業領域。公司口號是「くらし、気持ち、ピカピカ」（生活、心情都亮晶晶），意思是不只讓東西變乾淨，使用這些產品本身也要讓人覺得舒服，所以公司自己也必須是乾淨的。整篇的脈絡是：自有品牌不是終點，而是把代工從「承包」升級成「共創」的槓桿。",
-            "quote_ja": "",
-            "quote_zh": ""
-          }
-        ]
-      }
-    ]
   }
 ]
