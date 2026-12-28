@@ -1,5 +1,136 @@
 [
   {
+    "date": "2026-12-28",
+    "daily_summary": "年假這期 Product 圈在談同一件事：AI 做得又快又像樣，但判斷不能交出去。研究摘要句句屬實也可能誤導決策，AI 給的策略越合理越平庸；給工作室最直接的一句是，客戶自己用 AI 做的草稿，正好是你展現眼光的最好起點。Brand 圈還在放假，今天的品牌案例看 Saint-Urbain 怎麼幫一家被接手的社區披薩店改名換裝，卻刻意留下舊招牌。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "Human-led is a losing brand",
+          "url": "https://uxdesign.cc/human-led-is-a-losing-brand-85f27e10cbf8",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者 Dan Maccarone 從客戶一句「我也有一樣的 AI，為什麼要付錢給你？」談起，主張設計師把自己包裝成「human-led、不用 AI」是一面插錯山頭的旗：用「拒絕」定義自己的價值，等於站在越來越多人眼中的便宜替代品上。他認為客戶帶著用 Lovable、v0 做出來的半成品來開會，是最好的 brief：那是願景的表達，不是執行，設計師應該拿它當第一版概念，再用自己的眼光把它做成真正可用的東西（他引用 Paul Boag 的例子：設計師花一小時改客戶用 Claude 做的東西，客戶看傻了）。另一半篇幅在談「眼光」怎麼養：AI 吃掉了新人練手的瑣碎工作，研究也發現重度依賴 AI 的人只剩在核可選項，判斷力會萎縮。對工作室的啟發：別賣「不用 AI」，賣「把客戶的草稿做到好」；也要刻意讓資淺設計師做真正會犯錯的決定，並保留自己先手繪粗稿、再丟給 AI 的習慣。"
+        },
+        {
+          "title": "The danger of delegating UX research synthesis to AI",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "作者 Minh N. Ly 的論點是：AI 做的研究摘要就算每一句都正確，整體仍可能扭曲研究結果。他把「synthesis」拆成四件事：擷取證據、找模式、解讀意義、決定哪些影響產品，前兩層可以對照逐字稿驗證，後兩層需要人的判斷。他用一個飲料品牌 App 的 12 人訪談說明三種誤導：只有 2 人提到的「販賣機覆蓋不足」可能因為放在資料中段而被漏掉；7 人都說「用 Apple Pay 付款」，但其中 4 人是嫌 App 麻煩、3 人根本不知道 App 能付款，混成一個主題就把「溝通問題」和「體驗問題」攪在一起；只按出現次數排序，會把一種優先順序標準包裝成研究的自然結論。結果產品團隊可能決定重做付款流程，但真正支持這個決定的只有 4 份訪談。對工作室的啟發：交付研究報告時，把「觀察」和「解讀」分開寫，並寫清楚排序依據，讓客戶能回頭追問判斷是怎麼來的。"
+        },
+        {
+          "title": "A product manager’s 24 reflections on 2026",
+          "url": "https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "Adrian Raudaschl 這一年從 PM 升成管理職、團隊長大約十倍，整理出 24 條年度心得，最值得讀的是前幾條。第一條：他把各團隊的需求丟給 AI 問明年策略，答案推理嚴謹、無懈可擊，但直覺一直說不對；越補脈絡答案越有說服力也越平庸，最後才發現 AI 是在推向「讓最多人滿意」的策略，他稱為被「coerced to the mean」。他的建議是用 AI 收集資料，但自己把想法簡化到有立場為止；提案只帶一個最強的理由，因為弱論點會稀釋強論點；簡報只做一張真正重要的投影片，講完就停下來讓大家提問。還有一條很實用：用 AI 幫自己過濾資訊後，記得偶爾親自翻低優先的那一堆，不然注意力會萎縮。對設計師的啟發：AI 給的「合理」答案要多問一句「這是不是平均值」。"
+        }
+      ],
+      "buzz": "年假期間 Product 圈的文章幾乎都在回答同一題：AI 讓產出變便宜之後，人的價值剩下什麼。共識是判斷力不能外包：研究摘要要能追溯推論過程，策略要自己簡化到有立場，設計師則要把客戶用 AI 做的草稿當成 brief 而不是威脅。另一個反覆出現的擔憂是新人練手的工作被 AI 吃掉，下一代的眼光要從哪裡養。"
+    },
+    "brand": {
+      "articles": [],
+      "buzz": "Brand 圈還在放年假：Brand New 停更、It's Nice That 和 DIELINE 只剩年度榜單，Design Week 最新一篇是 12/24 的年度回顧，這三天沒有夠好的新文章，這區先空著。"
+    },
+    "highlights": {
+      "summary": [
+        "判斷不能交出去",
+        "研究摘要句句屬實也可能誤導決策",
+        "正好是你展現眼光的最好起點"
+      ],
+      "product": [
+        "判斷力不能外包",
+        "當成 brief 而不是威脅",
+        "下一代的眼光要從哪裡養"
+      ],
+      "brand": []
+    },
+    "brand_cases": [
+      {
+        "title": "Saint-Urbain remixes nostalgia for food influencer Mike Chau’s family pizza joint",
+        "title_zh": "Saint-Urbain 為美食網紅 Mike Chau 的家庭披薩店，重新混搭出一份懷舊感",
+        "url": "https://www.itsnicethat.com/articles/saint-urbain-masani-pizza-graphic-design-branding-011226",
+        "source": "It's Nice That（Rob Alderson）",
+        "lang": "英文",
+        "published": "2026-12",
+        "category": "理念落地",
+        "brand_name": "Masani Pizza（紐約皇后區 Forest Hills 的社區披薩店，前身為 Lillian Pizzeria）",
+        "consultant": "Alex Ostroff（Saint-Urbain 創辦人暨創意總監）",
+        "partial": false,
+        "cover_image": "https://m.itsnicethat.com/original_images/15-Masani-St-Urbain-Bag-1.jpg?class=w1440",
+        "story": {
+          "problem": "美食網紅 Mike Chau（Instagram @foodbabyny，兩個帳號合計超過 50 萬追蹤）和太太買下從小吃到大的社區老店 Lillian Pizzeria，用三個孩子 Matty、Sammy、Nicky 的名字改名為 Masani。難題有兩個：老闆喜歡 90 年代嘻哈、球鞋和紐約街頭文化，又怕「家庭餐廳」做得太可愛、太俗；而這家店是當地地標，換老闆不能把街坊的記憶一筆抹掉。",
+          "approach": "Saint-Urbain 先做的不是畫圖，而是說服老闆「當一家家庭餐廳是 OK 的」。視覺參考 McPizza、Jack in the Box、Pizza Hut 這些食物懷舊感，加上紐約招牌和附近 Forest Hills 體育場的演唱會海報，但刻意不做「把老東西現代化」的復古品牌，要求每個元素都只屬於這家人、這條街。識別以手繪 wordmark 和 MP 字母組合為核心，三套字體分工營造「當代但熟悉」；三個孩子畫成插畫放上外牆，細節反覆修到孩子本人認得出自己。最關鍵的一步：保留原本 Lillian 的店招，只補字母、調字距改成 Masani Pizza。",
+          "result": "產出涵蓋三款披薩盒、單片和義大利麵包裝、店面招牌與窗貼，還有帽子、T 恤、帽 T、托特包、火柴盒、飛行夾克等周邊；部分被淘汰的提案方向（地鐵站小方磚、「披薩蜥蜴」）也回收用在周邊上。文章沒有提供營收等數字。",
+          "takeaway": "接手老店的案子，先問「哪些記憶不能丟」：一個改字的舊招牌，可能比整套新識別更能讓老客人買單。顧問也要幫客戶克服對自身特質的彆扭（這裡是怕「家庭」太俗），把它轉成差異化。被否決的提案不一定要丟，可以降級成周邊或延伸物，讓投入的探索繼續有價值。"
+        },
+        "guide": [
+          {
+            "heading": "從常客變老闆：一家社區老店換手",
+            "body": "文章開頭說，很多人都幻想過買下家附近的小酒館或咖啡店，想著要怎麼改菜單、改裝潢、改品牌，但幻想之所以完美，是因為不用面對現實。Mike Chau 和太太 Alexandra 真的做了：他們買下皇后區 Forest Hills 的 Lillian Pizzeria，這家店是當地地標，也是 Chau 家長年的愛店。Mike 從 2014 年經營 Instagram 帳號 @foodbabyny，內容是一家五口到處吃餐廳，兩個帳號加起來超過 50 萬追蹤。他去年夏天還說「從沒想過自己開餐廳」，直到 Lillian 要出售。夫妻倆用三個孩子 Matty、Sammy、Nicky 的名字組成新店名 Masani。"
+          },
+          {
+            "heading": "顧問的第一份工作：說服客戶接受自己",
+            "body": "Mike 找上多年好友、Saint-Urbain 的創辦人 Alex Ostroff，他同時具備專業和對這家人的熟悉。Alex 形容 Mike 有兩面：一面是紐約美食圈受尊敬的人物，喜歡 90 年代嘻哈、球鞋、街頭服飾，希望識別反映這一面；另一面是很投入的父親，店名就取自孩子。但 Mike 反而對強調「家庭」很猶豫，怕做得太可愛、太老套。Alex 說，Saint-Urbain 有一部分的任務，是讓 Mike 相信當一家家庭餐廳是可以的。",
+            "quote_ja": "Part of Saint-Urbain’s role, Alex explains, was to convince Mike that “it was ok to be a family restaurant.”",
+            "quote_zh": "Alex 說，Saint-Urbain 的任務之一，是讓 Mike 相信「當一家家庭餐廳是可以的」。"
+          },
+          {
+            "heading": "懷舊，但拒絕只是復古",
+            "body": "設計語言取材自食物相關的懷舊記憶：早年的 McPizza、Jack in the Box、Pizza Hut，也呼應紐約街頭招牌，以及附近 Forest Hills Stadium 的演出海報（這個場地辦過 The Monkees、Sly and The Family Stone、Ramones 的演出）。難處在於把這些歷史參考重新混搭，既要新鮮，又要說出這一家人的個性。Alex 直言很討厭品牌只是把舊東西重做一次：很多公司喜歡 vintage、heritage 風格，只想把舊的東西現代化；他們要的是「只屬於 Masani、只屬於 Mike 一家、只屬於 Forest Hills 這家店，別人拿不走」的東西。",
+            "quote_ja": "Something that couldn’t belong to anybody else.",
+            "quote_zh": "一個不可能屬於其他任何人的東西。"
+          },
+          {
+            "heading": "手繪字標與三套字體的分工",
+            "body": "識別的核心是一個手繪 wordmark，帶有外擴、有機感的襯線細節，Alex 說要「浪漫、有表情」，營造溫暖好親近的氛圍，也帶點經典紐約字體（例如原版 I ♥ NY）那種熟悉友善的感覺。另有一個 MP 字母組合，最醒目的用法是在店面櫥窗上。字體方面：主字體 PP Neue York Normal 取其「當代又熟悉」，帶點去皇后區的城市感；搭配 Firelli Bold 的俏皮襯線，以及 HW Animo R350 的工業感，後者被做成圓形、泡泡狀的文字處理，像老店面招牌上的字。每個選擇都在拿捏同一件事：溫暖懷舊，但不能滑向煽情。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/13-Masani-St-Urbain-Sign-1.jpg?class=w1080",
+              "caption": "店面櫥窗上手繪的紅底金邊 MP 字母組合，陽光把字母影子投在人行道上"
+            }
+          },
+          {
+            "heading": "把孩子畫進品牌：真實人物的分寸",
+            "body": "最容易變俗的，是品牌裡放了三個孩子的插畫。Alex 說團隊花很多力氣把細節做對，因為他們不是一般的品牌角色，而是住在離店一個街區的真實孩子；插畫現在就畫在建築側面，孩子每天都會經過。團隊的標準是：要讓孩子喜歡、認得出自己，會興奮地指著招牌跟朋友炫耀。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/05-Masani-St-Urbain-Kids-Lockup.jpg?class=w1080",
+              "caption": "三個孩子戴著廚師帽的插畫標誌，上方是 MASANI、下方是 Pizza 手繪字標，副標寫著「A Family Business」"
+            }
+          },
+          {
+            "heading": "延伸範圍，以及被否決提案的去處",
+            "body": "Saint-Urbain 的產出量很大：三款披薩盒、單片披薩包裝、義大利麵餐盒；周邊有棒球帽、T 恤、帽 T、托特包、火柴盒，甚至一件飛行夾克。其中一些周邊用上了早期被淘汰的提案方向：一個以當地地鐵站的小方磚為靈感，另一個比較實驗性，有一隻最後沒能登場的「披薩蜥蜴」。被否決的探索沒有白費，而是換個位置繼續用。"
+          },
+          {
+            "heading": "最簡單也最重要的決定：留下舊招牌",
+            "body": "在這麼大量、這麼有表現力的工作裡，文章認為最關鍵的反而是最簡單的一步：原本 Lillian Pizza 的店面招牌沒有拆掉，而是改成 Masani Pizza，成為過去、現在與未來之間的視覺橋樑。Alex 說 Mike 從小就去那家店，他們不想把那段歷史完全抹掉，只是補上字母、調整字距、確保一切順眼。他覺得這是很直接的設計動作，卻是最有意義的一個：走過這家店，你會認出舊餐廳的某些東西，雖然它已經是一家新店。文章最後提到，Alex 談這個案子時一再用到「愛」這個字，他認為這份投入在成品裡看得見。",
+            "quote_ja": "It’s a pretty straightforward design move, but I think it’s one of the most meaningful.",
+            "quote_zh": "這是很直接的設計動作，但我覺得它是最有意義的之一。",
+            "image": {
+              "url": "https://m.itsnicethat.com/original_images/01-Masani-St-Urbain-Restaurant.jpg?class=w1080",
+              "caption": "改造後的店面：石砌轉角屋，正中是由舊招牌改字而成的 MASANI PIZZA，兩側新招牌放上孩子插畫與 MP 標誌"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "daily_summary": "聖誕節這期 Product 圈在做年末盤點：有人回頭問「夠好了」到底是誰說了算，有人整理出今年 AI 讓設計師重新定義工作的三條線。Brand 圈幾乎全面休刊，今天的品牌案例改看 Base Design 怎麼幫 Visa 改版：不動舊資產，只幫老品牌加上新的使用方式，對接老客戶改版很有參考價值。",
     "jenny_wen": {
@@ -1522,71 +1653,5 @@
         ]
       }
     ]
-  },
-  {
-    "date": "2026-11-30",
-    "daily_summary": "感恩節週末新文章不多，但有兩篇值得讀：一位獨立設計師老實盤點 AI 哪裡好用、哪裡不行，結論是 AI 原型很強，但洞察還是要自己消化；另一篇主張設計的價值要從畫面轉到定義意義與結構。Brand 這邊，London Museum 新館商店示範了怎麼讓 30 多家工作室各自發揮，又不失整體感。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": true,
-      "title": "Coding is solved—now what do we do? | Simon Willison",
-      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-      "summary": "做了 27 年工程師的 Simon Willison 二度上節目，說工程師這份工作過去一年的變化，比他整個職涯加起來還大。聊到「放不下 AI」的狂熱、工程師與數學家的存在焦慮、AI 怎麼讓遊戲開發變簡單，以及為什麼現在每個工程師都需要一個行銷夥伴。內容偏工程，完整逐字稿要付費，設計師可以挑「做得出來不難，難的是讓人知道」這段聽。"
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "How I use AI as a solo designer",
-          "url": "https://uxdesign.cc/how-do-i-use-ai-as-a-solo-designer-956a3954614e",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "作者從 30 多人的設計團隊跳到 B2B 電商新創當唯一的 UX，逐項盤點 AI 在他工作裡哪些好用、哪些失敗。最好用的是用 Claude Code 做可互動原型：紙上草圖→Figma 排版→Claude Code 做出單一 HTML 原型，連使用者測試前 15 分鐘都能一句話把商品資料從服裝換成電子產品，讓受測者不被假資料分心。研究彙整則踩過坑：全丟給 Gemini 整理很快，但兩週後幾乎記不得結論、細節被抹平，還會出現受訪者沒講過的話，所以他改成自己記時間戳、自己歸納主題，AI 只當「超級文字編輯器」。拿 AI 找新視覺方向則很失望，產出天馬行空卻沒深度。對人力少的工作室很實用：AI 最值得投資在原型和溝通，洞察那一段必須自己消化，否則提案時會沒有底氣。"
-        },
-        {
-          "title": "The end of the interface is the beginning of design",
-          "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "Patrizia Bertini 認為設計這十年從「design thinking」退化成「design doing」：Figma 讓工具變成工作室、McKinsey 報告讓產出被量化、設計師被塞進 sprint 用畫面數計績效，結果 AI 一來，畫面成了最便宜的東西。她預測使用者未來看到的介面會由各自的 AI agent 依裝置和情境即時生成，設計師的工作會從畫面、元件往上一層，變成定義「意義」：每個元素是什麼、和誰有關、什麼情況下絕不能隱藏（例：按鈕不再是藍色方塊，而是「確認付款的動作」）。她用早年使用者自訂 stylesheet 的無障礙經驗做比喻，也引用 John Maeda 2026 年報告「From UX to AX」。對工作室的啟發是：提案時要能說清楚結構和規則，而不只是交付漂亮畫面。"
-        }
-      ],
-      "buzz": "感恩節週末產品圈比較安靜，討論集中在 AI 對設計師的實際影響：一邊是實戰派分享 AI 原型已經取代 Figma 點擊原型，但研究洞察交給 AI 會讓人失去判斷力；另一邊是觀點派主張設計要從畫面退到後面，去定義資訊結構與意義。UX Collective 也開了新系列，改問「AI 正在把我們變成什麼樣的人」。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "Playful shop design for new London Museum embraces ‘radical eclecticism’",
-          "url": "https://www.designweek.co.uk/playful-shop-design-for-new-london-museum-embraces-radical-eclecticism/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "London Museum 花 4.37 億英鎊搬進 Smithfield 市場的 1883 年維多利亞建築，館方設計總監 Josh Green（前 Burberry、建築師出身）一口氣找了 30 多家大大小小的創意工作室分工。商店的要求是「忠於博物館品牌，但因為有獨立入口，要有自己的個性」，而且必須靈活：中層展示櫃仿照磚拱造型、可以移動，延續舊市場店鋪能「打通」擴張的設計邏輯。陳列把倫敦地標做成迷你城市模型，順勢展示新識別的招牌鴿子周邊；磁磚用倫敦工地廢土壓製，櫥窗則是充滿倫敦梗的「出門必備組」。對工作室的啟發：大型品牌案可以用一個清楚的總原則（這裡是「radical eclecticism」）管理多家廠商，讓每塊都有個性又不散。"
-        }
-      ],
-      "buzz": "這段期間品牌圈新文章很少，焦點落在 London Museum 新館：從 Uncommon 的新識別到商店、導視、餐廳，30 多家工作室各負責一塊，示範了用一個總原則串起多方合作。Creative Review 也報導了 Turner’s House 的新識別，延續文化機構換裝的話題。"
-    },
-    "highlights": {
-      "summary": [
-        "AI 原型很強，但洞察還是要自己消化",
-        "從畫面轉到定義意義與結構",
-        "各自發揮，又不失整體感"
-      ],
-      "product": [
-        "AI 原型已經取代 Figma 點擊原型",
-        "去定義資訊結構與意義"
-      ],
-      "brand": [
-        "用一個總原則串起多方合作",
-        "文化機構換裝"
-      ]
-    },
-    "brand_cases": []
   }
 ]
