@@ -1,5 +1,172 @@
 [
   {
+    "date": "2027-01-01",
+    "daily_summary": "新年快樂！跨年這兩天文章不多，但有一篇很適合工作室開工前讀：好設計死在會議室，常常是因為我們只研究了題目，沒研究拍板的那個人。Brand 這邊兩個案子也很呼應，Pentagram 幫詩刊改版、Bulletproof 幫 170 年的礦泉水換裝，都是把品牌本來就有的角色重新請出來當主角，而不是另外發明一個。",
+    "jenny_wen": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "lenny": {
+      "has_content": false,
+      "title": "",
+      "url": "",
+      "summary": ""
+    },
+    "product": {
+      "articles": [
+        {
+          "title": "Design for the Client You Have, Not the One You Want",
+          "url": "https://medium.com/design-bootcamp/design-for-the-client-you-have-not-the-one-you-want-bf362e0a3e62",
+          "source": "Bootcamp",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "作者 Brett Yancy Collins 第一次見客戶，會先拿出 FedEx logo 問「你看到了嗎？」，看的不是對方聰不聰明，而是他怎麼看設計。他把這套方法叫 Design Threshold（設計門檻），拆成三件事：看得懂多少設計、能接受多陌生的東西、願不願意信任專業，而且這三項不一定同步。接著他會問客戶合作過幾個設計師、當時扮演什麼角色，再把客戶分成四種：懂得放手的、合作過好設計師卻放不下控制的、被前一個設計師傷過的、沒經歷過好合作的，每種的開場重點都不同。最實用的提醒是：客戶說上一個設計師「不懂我」時，要去看舊作品和修改過程，因為造成失敗的條件沒變，你也會踩到同一個坑。這幾個問題可以直接放進隅室的第一次訪談。"
+        },
+        {
+          "title": "The undo button ends where the workflow spreads",
+          "url": "https://medium.com/design-bootcamp/the-undo-button-ends-where-the-workflow-spreads-376bc1fc8698",
+          "source": "Bootcamp",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "文章從一個情境開始：AI 客服一分鐘內做完退款、結案、寄信，結果退太多錢，想復原才發現三個動作的「回頭路」完全不同：退款只能再補收一次、客戶紀錄改回去但舊資料已經被別的報表讀走、信寄出去就是寄出去了。作者的論點是，復原不是一顆按鈕，動作一旦跨到別人的系統，就變成一個需要重新協商的新動作。具體做法有三個：設計一個「復原畫面」，用白話寫清楚發生了什麼、哪些還能改、該找誰處理；請使用者批准時，把不可逆的步驟獨立標出來；讓 AI 先做可逆的、最後才做不可逆的。做任何有 AI 代辦功能的產品，都可以拿這個分類去盤點流程。"
+        },
+        {
+          "title": "Nobody knows anything",
+          "url": "https://uxdesign.cc/nobody-knows-anything-8e92c9f86b5d",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "作者借編劇 William Goldman 的名言「沒有人知道任何事」回顧 2026 年：AI 預測幾乎每個方向都失準，但大家的語氣都一樣有自信。真正值得看的是後半段，他整理了幾份研究：ChatGPT 出現後大眾的寫作風格變得更窄，連沒用 AI 的人也開始像它；另一個實驗發現，寫作者拿 AI 的點子後故事變好看了，彼此卻也更像。他把這件事接回設計，提到 Burberry、Saint Laurent 等品牌都換成相似的大寫無襯線字。結論是當平均值最容易做出來，有辨識度的聲音反而變稀有，不過他也引用反方意見：品味要有真本事撐著，不是聲音大就算。"
+        },
+        {
+          "title": "Gems, games and guilt: my year of Duolingo",
+          "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb",
+          "source": "UX Collective",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "一位 UX 設計師每天用 Duolingo 超過一年後寫的體驗檢討，重點是遊戲化什麼時候會反過來傷害學習。例子都很具體：限時加分讓人選擇快點答錯、看答案、往下走；「完成三堂零失誤課程」的任務會隨機出現，讓人不敢嘗試；下課後連續跳出的慶祝畫面，把使用者訓練成看都不看就按繼續，結果真正有用的文法提示也一起被滑掉。他還實測關掉動畫的設定，發現很多動畫照跑。作者提出的改法也很務實，例如把零失誤門檻降到 80%，或讓人自己挑任務。做會員、任務或獎勵機制時，可以拿來檢查獎勵到底在鼓勵什麼行為。"
+        }
+      ],
+      "buzz": "跨年的 Product 圈一邊回顧、一邊把問題拉回人身上。有人提醒拍板的客戶也是設計題目的一部分，有人用一年的 Duolingo 經驗證明獎勵設錯方向會讓人學會敷衍；AI 這邊則開始談做錯了怎麼收拾，而不只是能做多快。"
+    },
+    "brand": {
+      "articles": [
+        {
+          "title": "Pentagram Gives ‘Poetry’ the Last Word",
+          "url": "https://www.printmag.com/branding-identity-design/pentagram-gives-poetry-the-last-word/",
+          "source": "PRINT",
+          "lang": "EN",
+          "studio_related": true,
+          "summary": "PRINT 同時訪問了 Pentagram 合夥人 Andrea Trabucco-Campos 和《Poetry》詩刊的創意總監、總編輯，談這次改版。原本只是想微調 Michael Bierut 2017 年起的封面系統，談著談著才發現其實需要重做。有兩個判斷很值得學：一是雜誌歷史長、受敬重，基金會卻沒有同等待遇，所以反過來把雜誌的飛馬標誌重畫成四種姿態，擴大給整個基金會用；二是封面改放當期詩作裡的幾個字，內頁也把作者名移到詩的下方，讓讀者先讀到詩，而不是先看是誰寫的。他們也談到界線：不會拿詩句去賣帽子。Trabucco-Campos 最後說，交出手冊就走的話，你永遠沒機會驗證自己的假設，這對想做長期陪伴的工作室很有參考價值。"
+        },
+        {
+          "title": "Topless but classy: Bulletproof’s identity for Portuguese water brand Luso merges heritage, modernity and craft",
+          "url": "https://bpando.org/2026/12/31/bulletproof-luso-portuguese-water-brand-heritage-topless-classy/",
+          "source": "BP&O",
+          "lang": "EN",
+          "studio_related": false,
+          "summary": "水喝起來都差不多，要怎麼做品牌？這篇評論拆解 Bulletproof 替葡萄牙礦泉水 Luso 做的新識別。Luso 從 1852 年的溫泉小鎮起家，近年被新競爭者搶走市佔，水又越來越被當成健康機能商品來賣；Bulletproof 沒有跟著講機能，而是回到小鎮歷史，訂出「Guardian of Care（照顧的守護者）」這個概念，再把品牌舊有的喝水女神 Pureza 升為主角，放進巨大的紅色 1852 數字、玻璃瓶浮雕和封蠟章造型的標誌。配色只留紅、白、深藍，瓶身標籤刻意做小。可以學的是順序：先找到一個概念，再決定哪個舊資產最能代表它，其他全部收斂。"
+        }
+      ],
+      "buzz": "Brand 圈年末談的是老品牌怎麼用自己的舊資產。詩刊的飛馬、礦泉水的喝水女神，都是本來就存在、只是沒被好好使用的角色；改版的工作比較像選角和重畫，而不是從零發明。BP&O 的年度回顧也說，今年留得住人的是手寫字、有個性的角色和幽默感。"
+    },
+    "highlights": {
+      "summary": [
+        "沒研究拍板的那個人",
+        "把品牌本來就有的角色重新請出來當主角"
+      ],
+      "product": [
+        "拍板的客戶也是設計題目的一部分",
+        "獎勵設錯方向會讓人學會敷衍",
+        "做錯了怎麼收拾"
+      ],
+      "brand": [
+        "老品牌怎麼用自己的舊資產",
+        "比較像選角和重畫",
+        "手寫字、有個性的角色和幽默感"
+      ]
+    },
+    "brand_cases": [
+      {
+        "title": "How to craft the identity of a heritage brand",
+        "title_zh": "如何打造一個傳承品牌的識別",
+        "url": "https://www.creativebloq.com/branding/how-craft-identity-heritage-brand-121518244",
+        "source": "Creative Bloq（Computer Arts）",
+        "lang": "英文",
+        "published": "2015-12",
+        "category": "理念落地",
+        "brand_name": "Aspall（英國薩福克郡 1728 年創業的蘋果酒家族品牌）",
+        "consultant": "NB Studio（倫敦設計工作室，由資深設計師 Kirsty Whittaker 解說）",
+        "partial": false,
+        "cover_image": "https://cdn.mos.cms.futurecdn.net/37182ec0526240992514d5bbf9c76e9b-795-80.jpg",
+        "story": {
+          "problem": "Aspall 是從 1728 年做到第八代的蘋果酒家族，經營的兩兄弟對蘋果非常狂熱，品牌看起來卻疲憊又不一致：字標有很多版本、字體也用了很多種。設計師的感受是，它跟實際見到的人完全對不上。",
+          "approach": "NB Studio 先當偵探：清查所有產品和 logo 出現的地方，再到 Aspall Hall 翻檔案，找舊標誌、圖案和照片。定位直接取自品牌自己的 Twitter 簡介。接著診斷舊字標哪裡有個性、哪裡難用，到印刷圖書館找參考後重畫；騎士標誌請插畫家對照原本的雕像重刻，蘋果請植物畫家繪製，最後用配色、家族人物版畫和在地語氣收在一起。",
+          "result": "新識別涵蓋酒標、網站、店頭陳列和車輛，也替之後的新口味、醋系列和新產品留好規則。文章沒有提供銷售數字。",
+          "takeaway": "提案前先做一次「品牌資產盤點」：把客戶所有 logo 版本和老東西攤開，分成要留的、要修的、要丟的，改動就有根據。定位也不一定要重寫，客戶平常怎麼介紹自己，可能就是最準的那句。"
+        },
+        "guide": [
+          {
+            "heading": "題目：人很有活力，品牌卻很累",
+            "body": "Aspall 是英國薩福克郡的蘋果酒品牌，從 1728 年傳到第八代。NB Studio 接到的任務，是抓住這個將近 300 年的家族企業獨有的怪脾氣，更新整個識別，範圍包括餐飲通路和零售通路的包裝、網站、店頭陳列和車輛。經營公司的 Barry 和 Henry Chevallier 兩兄弟對蘋果很狂熱，到現在仍照創辦人 Clement Chevallier 在 1728 年立下的標準做酒。但設計師見過本人後，覺得品牌外觀又舊又不統一，完全沒有他們身上的活力。",
+            "quote_ja": "It just didn't match the vitality of the people we met.",
+            "quote_zh": "它就是跟我們見到的人的活力對不上。"
+          },
+          {
+            "heading": "定位：答案就在客戶的 Twitter 簡介裡",
+            "body": "團隊沒有另外寫一套漂亮的定位，而是在 Aspall 的 Twitter 上找到現成的：第八代蘋果酒家族、1728 年起就在薩福克、對蘋果和品質很執著、英國的新成功故事。短短 140 字以內，歷史、產地、個性和現在的氣勢都有了。他們把設計目標訂成：更新一個真正的職人品牌，讓它像一個當代的英國經典。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "第一步先當偵探：清查現況、翻檔案",
+            "body": "動手設計之前，團隊先把整個產品線和 logo 出現的位置查過一遍，發現字標有很多變體，字體也用了很多種。接著他們到 Aspall Hall 翻檔案，從積灰塵的舊文件和紀錄裡找出老標誌、圖案和照片，當作之後設計的真實素材。這一步同時回答了兩件事：現在亂在哪裡，以及有什麼好東西被忘記了。",
+            "quote_ja": "But the first role any designer needs to play is detective.",
+            "quote_zh": "但任何設計師要扮演的第一個角色，都是偵探。",
+            "image": {
+              "url": "https://cdn.mos.cms.futurecdn.net/d3d076280f2b065bb94193d99244dfb2.jpg",
+              "caption": "從檔案裡找到的老東西：舊酒瓶、陶製酒壺、馬克杯、木箱和老照片，上面有各種 Aspall 舊字體與騎士圖案"
+            }
+          },
+          {
+            "heading": "概念：把蘋果酒當香檳看待",
+            "body": "早期的幾個想法後來都留在成品裡：識別要從檔案裡長出來；用對待香檳的態度對待蘋果酒；以及一個以字體為主的概念「榨蘋果機遇上印刷機」。第三個想法把產品的製程和設計的手法接在一起，也解釋了後面為什麼會花那麼多力氣在字標上。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "字標：先診斷，再重畫",
+            "body": "舊字標不是全部丟掉。團隊認為 P 和 A 有個性，但也找到毛病：A 的長尾巴很有特色，卻讓字標很難運用，而且 A 和 S 中間空太多。他們到倫敦的 St Bride 印刷圖書館研究花飾筆畫、連字和各種怪字形，再把字標重畫一次，原則是有辨識度的都留下，只是做得更好。新版更像書法和石刻的字：放大的字首 A 保留長尾巴，兩個 A 的橫槓對齊，加上斜襯線，L 的弧線也往上提。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://cdn.mos.cms.futurecdn.net/26f673a234be78e3e031c15c8f2ac984.jpg",
+              "caption": "字標的設計說明圖：逐一標出放大的 A、長尾巴、P 的碗形、對齊的橫槓和 L 的尖角各自的作用"
+            }
+          },
+          {
+            "heading": "插畫：找對人，讓騎士和蘋果活起來",
+            "body": "舊的騎士標誌看起來沒有手工感，團隊希望他更有精神，就請插畫家 Christopher Wormell 手工刻製新版，並回頭參考騎士圖案最初依據的那尊雕像。蘋果是品牌的核心，所以另外請植物畫家 Rosie Sanders 畫了一組蘋果。團隊很開心找到一個跟客戶一樣迷蘋果的人，可見他們挑合作對象時，也在找和品牌同樣的執著。",
+            "quote_ja": "",
+            "quote_zh": ""
+          },
+          {
+            "heading": "收在一起：給未來用的規則",
+            "body": "最後把所有零件組起來：配色呼應薩福克的風景，酒標放上創辦人和家族成員的版畫肖像，文案語氣取自當地的說話方式。團隊強調這次改版很小心對待 Aspall 的傳承，重點是凸顯產品的真實；同時也訂出夠穩固的原則，讓之後的新口味、醋系列和新產品都能接著用。文章只談設計過程，沒有提到改版後的銷售成果。",
+            "quote_ja": "",
+            "quote_zh": "",
+            "image": {
+              "url": "https://cdn.mos.cms.futurecdn.net/280a7a2a26835f9e271db9cb4cdf5b1e.jpg",
+              "caption": "改版後的五款蘋果酒：同一個橢圓標籤和字標，用顏色和不同的人物肖像區分口味"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "daily_summary": "年底這兩天產業很安靜，但幾篇年度回顧剛好串成一條線：AI 讓「做出東西」變便宜，真正值錢的是判斷力。Product 這邊有設計師自學 AI 七週的完整紀錄，結論是關鍵畫面自己畫、其餘交給程式；Brand 這邊兩個年度最佳都在說同一件事，好識別要從客戶自己的歷史和土地長出來，而不是套一個流行的符號。",
     "jenny_wen": {
@@ -1483,148 +1650,6 @@
               "url": "https://i0.wp.com/thedieline.com/wp-content/uploads/2026/04/JPG-High-Res-Original-bee-us-atf-holiday-target-fy26-board-game-lifestyle-sticker_NI-66288.jpg?resize=1024%2C1024&quality=80&ssl=1",
               "caption": "把蜜蜂圖案的紅色貼紙貼到迷你護唇膏頂端，護唇膏就變成桌遊棋子"
             }
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-04",
-    "daily_summary": "今天 Product 圈最實在的提醒是：AI 讓產出變快，但設計系統和判斷力的漏洞也跟著被放大，Figma 直接教你怎麼防止設計系統走樣。Brand 這邊，高端品牌被要求證明真實價值，而不是只看起來很貴；品牌案例則看中川政七怎麼把太宰府天滿宮的小賣店做到營收 6 倍。",
-    "jenny_wen": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "lenny": {
-      "has_content": false,
-      "title": "",
-      "url": "",
-      "summary": ""
-    },
-    "product": {
-      "articles": [
-        {
-          "title": "How to prevent drift in your design system",
-          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
-          "source": "Figma Blog",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "作者在別人的設計系統裡工作了 15 年，發現沒有一個元件庫像擁有者以為的那麼乾淨：detached instance、寫死的 hex 色碼到處都是。以前靠團隊默契補洞，但交給 AI agent 後，一個遺失的 token 綁定會被快速複製到整個 codebase。他建議把 agent 當成「不會發問的新同事」，從五層補齊脈絡：tokens 的角色、可用元件與狀態、組合規則（例如一個 dialog 只能有一個主要按鈕）、產品政策、工程慣例。實作上從單一元件開始：檢查每個變體的變數綁定、讓 agent 能找到既有元件、缺變體先標出來再補。對幫客戶建設計系統的工作室來說，這篇幾乎就是交付時的驗收清單。"
-        },
-        {
-          "title": "We trust AI now. We just want someone to blame when it’s wrong.",
-          "url": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "作者 Dan Maccarone 隔一年半重做同一份使用者研究，發現大家用 AI 多了十倍，但信任反而下降：墨爾本大學與 KPMG 的調查顯示 66% 經常使用、只有 46% 願意信任，56% 已經因為 AI 出錯過。他認為準確度早就不是問題，真正讓人卡住的是「出錯時找誰負責」，引用 Madeleine Elish 的「道德緩衝區」概念：human in the loop 常常只是讓責任有地方落下。對做 AI 產品的設計師來說，該設計的不只是準確度提示，而是責任歸屬、確認點與可回復的機制。"
-        },
-        {
-          "title": "The designer you can’t afford to cut",
-          "url": "https://uxdesign.cc/the-designer-you-cant-afford-to-cut-fee56bbb4beb",
-          "source": "UX Collective",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "當公司用 AI 衡量「設計師還需不需要」時，作者提醒大家省錯地方了：做第一版畫面的人看起來容易被取代，但決定「該測什麼、問題到底是什麼」的人很難。她用訂閱制退訂的例子說明：團隊以為客戶忘了下一箱、想寄提醒信，訪談後才發現客戶第一箱還沒吃完，提醒信反而會加速退訂。她也引用 Stanford 研究：22–25 歲在高 AI 曝險職業的就業比預期低約 19%，主要是因為少招新人。結論是團隊要願意當新人培養判斷力的地方，這對想穩定接案品質、帶新人的工作室很有參考價值。"
-        }
-      ],
-      "buzz": "這兩天的討論都繞著同一件事：AI 做得出來，但誰來把關。設計系統的「漂移」會被 agent 加速擴散，使用者用 AI 越多卻越不信任它，真正想保留的是能負責的人；新人設計師的判斷力養成也因此變得更值得投資。"
-    },
-    "brand": {
-      "articles": [
-        {
-          "title": "Beyond the aesthetic: premium brands need to prove their worth",
-          "url": "https://www.designweek.co.uk/beyond-the-aesthetic-premium-brands-need-to-prove-their-worth/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": true,
-          "summary": "這篇是品牌設計公司的觀點文：過去「高端化」的公式是極簡包裝加低彩度，讓東西看起來貴就能賣貴，但現在消費者更挑剔。Nielsen 報告指出有超過 230 億美元消費從大眾商品轉向高端選擇，耐用度和品牌信任是關鍵考量。作者舉 Waitrose Cooks' Ingredients 包裝用文案與字體傳達料理樂趣、Apple Music 用真實水波拍出視覺為例，說明 AI 內容氾濫時，看得見的人為工藝反而更有價值。對工作室提案很好用：說服客戶「高級感」要建立在說得出的品質故事上。"
-        },
-        {
-          "title": "Play draws on the language of protest to rebrand Midi Health",
-          "url": "https://www.designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health/",
-          "source": "Design Week",
-          "lang": "EN",
-          "studio_related": false,
-          "summary": "美國女性線上醫療品牌 Midi Health 從更年期專科擴大成全方位女性健康平台，Studio Play 幫它重做品牌。策略只有一句話：社會叫女性隨年紀縮小自己，Midi 鼓勵她們佔據更多空間。所以視覺刻意避開溫和的 wellness 風格和冷冰冰的醫療感，改從抗議標語取材，以 ABC Repro 為基礎做了可變字體：海報上能大聲宣言，網站上又能冷靜清楚地陪病人理解症狀。品牌之外也重整了從首頁到預約的數位旅程，是品牌與 UX 一起改的好例子。"
-        }
-      ],
-      "buzz": "品牌圈在談「質感不夠，要拿得出證據」：高端品牌得證明工藝與用心，而不是靠極簡包裝裝貴。另一條線是品牌要敢表態，Midi Health 借用抗議標語的字體語言，讓女性健康品牌從溫和走向直接。"
-    },
-    "highlights": {
-      "summary": [
-        "設計系統和判斷力的漏洞也跟著被放大",
-        "證明真實價值，而不是只看起來很貴",
-        "營收 6 倍"
-      ],
-      "product": [
-        "AI 做得出來，但誰來把關",
-        "使用者用 AI 越多卻越不信任它",
-        "新人設計師的判斷力養成"
-      ],
-      "brand": [
-        "質感不夠，要拿得出證據",
-        "品牌要敢表態",
-        "從溫和走向直接"
-      ]
-    },
-    "brand_cases": [
-      {
-        "title": "工芸で地方創生は可能か？中川政七商店の新たな挑戦",
-        "title_zh": "工藝能帶動地方再生嗎？中川政七商店的新挑戰",
-        "url": "https://president.jp/articles/-/17099",
-        "source": "PRESIDENT Online",
-        "lang": "日文",
-        "published": "2016-01",
-        "category": "推廣通路",
-        "brand_name": "日本市・仲間見世（太宰府天滿宮觀光案內所的土產店等）",
-        "consultant": "中川政七（中川淳）",
-        "partial": false,
-        "cover_image": "https://president.ismcdn.jp/mwimgs/2/c/1200wm/img_2cc1896696026376f62c3e4578399c19186794.jpg",
-        "story": {
-          "problem": "日本各地觀光地的土產店，架上大多是哪裡都買得到、沒有地方特色的商品；另一頭，家族經營的小工藝廠接各種不知道會賣到哪裡的代工單，越做越疲憊。JR 西日本也試過在新幹線上賣地方名物，但一直做不出成績。",
-          "approach": "中川政七商店設計了「日本市」模式：由他們負責企劃與設計，和當地小工藝廠一起開發有地方特色的土產，再由中川政七商店買斷、批給合作的土產店（稱為「仲間見世」），同時協助賣場陳列和店員接待訓練。第一家是太宰府天滿宮觀光案內所的小賣店，開發了專屬織品圖案，把神牛、太鼓橋、梅枝餅等元素放進招牌商品花ふきん。他們刻意不自己開直營店，因為參道上本來就有在地商家，主角應該是當地人。同一套方法延伸到 JR 西日本的「走る日本市」，每 3 個月換一個沿線縣份的工藝品在新幹線上販售。",
-          "result": "太宰府的店改裝 2 年後營收成長到 6 倍，仲間見世擴展到函館機場的第 5 家店；「走る日本市」從 2015 年 5 月起依序推出山口、福岡、石川、岡山等縣。",
-          "takeaway": "品牌顧問的價值不只在做出好商品，還在「幫商品找到會賣的地方」；把設計、採購、通路、店員訓練串成一個能複製的模式，才能讓地方小廠真的活下來。隅室接地方品牌案時，可以把「誰來賣、在哪賣」放進提案範圍，甚至思考和通路方一起合作的形式。"
-        },
-        "guide": [
-          {
-            "heading": "背景：從家業改革到幫別人再生",
-            "body": "中川淳（第 13 代中川政七）在 2002 年進入奈良創業 300 年的麻織品老店中川政七商店，用不到 10 年讓公司急速成長，之後開始幫各地工藝廠做品牌再生，例如長崎波佐見的マルヒロ（HASAMI）、新潟三条的菜刀工房タダフサ。這篇是 2016 年初 PRESIDENT 回訪他，看他在「讓日本工藝恢復元氣」這個願景下，接下來做了哪些新事業。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "走る日本市：在新幹線上賣工藝品",
-            "body": "中川說他當時暫停接新的經營顧問案，轉而專注在「發掘好東西」。最主要的計畫是和 JR 西日本合作，在山陽新幹線新大阪到博多之間的車廂內，每 3 個月販售一個沿線縣份的工藝品與名物。JR 西日本以前試過類似的事但沒做出成果，才找上中川政七商店。他們和 JR 一起跑產地、研究廠商、企劃並設計商品，目的之一是把做東西的 know-how 傳給合作方。以第 3 彈石川縣為例，有加賀友禪老店用加賀五彩做的絲巾、在地纖維廠カジレーネ的旅行用品品牌 TO＆FRO，以及飄著金箔的梅昆布茶。",
-            "quote_ja": "",
-            "quote_zh": ""
-          },
-          {
-            "heading": "日本市模式：串起小工藝廠與土產店",
-            "body": "「走る日本市」其實是從「日本市計畫」延伸出來的。日本市的運作方式是：中川政七商店負責企劃設計，和當地小規模工藝廠一起開發有地方色彩的土產；工藝廠專心做好東西，中川政七商店把商品買斷後批給合作土產店，讓店裡有「只有這裡買得到」的商品；另外也協助賣場呈現和接待訓練。合作的土產店稱為「仲間見世」，第 1 號店就是太宰府天滿宮觀光案內所附設的小賣店，當時案內所要整修，對方希望連店裡的內容一起重整。",
-            "quote_ja": "日本市プロジェクトは地元の小規模な工芸の会社と土産屋とをつないでつくる小さな循環モデルです。",
-            "quote_zh": "日本市計畫是把在地小規模工藝公司和土產店串起來的一個小型循環模式。"
-          },
-          {
-            "heading": "太宰府：營收 6 倍的改造",
-            "body": "在太宰府，他們開發了原創織品圖案，用來做店舖限定的小物；中川政七商店的熱賣商品花ふきん（蚊帳布抹布）也印上神牛、太鼓橋、黃鶯、梅枝餅等太宰府天滿宮相關的圖樣，賣場裡同時擺放福岡縣在地的工藝品。中川說，原本那就只是一家「販賣部」氣氛的店，整修 2 年後營收成長到 6 倍。這個成功讓仲間見世開始往全國擴展，前一年 12 月在函館機場開了第 5 號店「函と館」。",
-            "quote_ja": "当初は本当にただ“売店”という風情の店だったのですが、リニューアルから2年経った現在は売り上げも6倍までアップしました",
-            "quote_zh": "一開始真的就只是一家「販賣部」感覺的店，整修 2 年後的現在，營收已經成長到 6 倍。"
-          },
-          {
-            "heading": "為什麼不自己開店",
-            "body": "中川的問題意識是：土產店本來就該賣當地的東西，但很多店擺的都是沒特色、到處都一樣的商品，不可能有魅力；地方上家族規模的工藝廠也因為接一堆不知道會賣去哪裡的單而疲憊。他希望工藝廠能帶著愛去做在地的東西，重新對工作感到驕傲。記者問他為什麼不乾脆自己去觀光地開直營店，他說參道上本來就有世代做生意的人，不該由他們跳出來搶，應該讓在地人當起點，他們提供 know-how 就好。他認為「地方有元氣」不是模糊的口號，必須是住在那裡的人和公司真的變好，中小企業經營沒改善就不可能做到。",
-            "quote_ja": "“地方が元気”というのはふわっとした概念ではなくて、そこに暮らす人や会社が元気でなければならない。",
-            "quote_zh": "「地方有元氣」不是一個模糊的概念，而是住在那裡的人和公司必須真的有元氣。"
-          },
-          {
-            "heading": "自家企劃：郷土玩具扭蛋與 300 週年",
-            "body": "除了和外部合作，公司內部也有新嘗試。2014 年 10 月推出「日本全國まめ郷土玩具蒐集」，等於是給大人玩的鄉土玩具扭蛋：把青森鳩笛、東京犬張子、愛媛姬達摩等 47 都道府縣快消失的鄉土玩具縮小，由模型大廠海洋堂製作，一次 400 日圓，讓人想集滿全套，藉此引起大家對地方工藝的興趣。記者觀察到，走る日本市、日本市、扭蛋都靠「限定期間、限定地點」的稀有感推動購買。2016 年創業 300 週年時，他們規劃在東京、岩手、長崎、新潟、奈良 5 地巡迴舉辦「大日本市博覽會」，和這些年合作過的各地廠商一起辦工作坊、講座與販售會。",
-            "quote_ja": "",
-            "quote_zh": ""
           }
         ]
       }
